@@ -1,0 +1,90 @@
+RuleTime Motion Implementation Report
+=====================================
+
+Summary
+-------
+Added a restrained motion system to the existing RuleTime application using its
+already-installed Framer Motion dependency. Existing routes, role checks,
+authentication behavior, datasets, and regulation reasoning remain in place.
+
+Implemented
+-----------
+- Central motion tokens and a MotionProvider with system, full, reduced, and
+  essential-only modes.
+- A persistent Appearance setting for motion preference, including defaults
+  for previously saved settings.
+- Route entrance transitions, animated active navigation indicators, and an
+  accessible mobile navigation drawer with focus handling, Escape dismissal,
+  and body-scroll locking.
+- Animated shared buttons, tabs, switches, dropdowns, modals, and real dashboard
+  counters/cards.
+- A global deduplicated toast view with accessible status roles, dismissal,
+  hover/focus pausing, and a matching timeout indicator.
+- Focus containment, Escape handling, focus restoration, and body-scroll
+  locking for the global search palette.
+- One-time entrance motion for the authentication knowledge graph, pausable
+  rotating introductory phrases, and password/theme icon transitions.
+- State-driven timeline detail transitions and staggered active-rule groups.
+- Selected-path-only edge animation in the knowledge graph; graph nodes are not
+  continuously animated.
+- Staggered eligibility results, comparison differences with animated
+  data-backed counts, and animated impact-simulation results/counts.
+- Shared frosted-glass card surfaces with subtle enter and hover-lift motion,
+  including dark-theme and reduced-motion behavior.
+- Expanded the authenticated content width and tuned responsive gutters to use
+  more desktop space while retaining compact mobile margins.
+- Added distinct color glows and symbol-only hover motion to sidebar icons,
+  without adding colored icon frames.
+- Reduced-motion CSS behavior and responsive handling for long document
+  status labels in the dashboard.
+- Vite ignores generated ZIP archives so refreshing the source bundle does not
+  interrupt its Windows file watcher.
+
+Follow-up corrections
+---------------------
+- All report CSV files carry a synthetic-data metadata row and note.
+- React Flow attribution is visible on the Overview and Knowledge Graph.
+- Route pages load on demand instead of shipping in the initial application
+  chunk.
+
+Validation
+----------
+- npm.cmd run lint: passed.
+- npm.cmd run build: passed.
+- Main application chunk is 593.29 kB; the previous >900 kB warning is gone.
+- Browser smoke checks on http://localhost:5173:
+  - Demo login and dashboard rendering.
+  - Motion preference saved as essential across reload, then restored to its
+    original system preference.
+  - Mobile drawer opens, receives focus, and closes with Escape.
+  - Global search locks body scrolling and closes with Escape, then restores
+    scrolling.
+  - Dashboard horizontal overflow checked at 360, 390, 768, 1024, 1440, and
+    1920 CSS pixels; document scroll width matched its client width at each
+    tested size.
+  - Route navigation from Overview to Ask RuleTime preserved the real answer
+    and evidence content.
+  - Timeline publication marker selected the real document detail.
+  - Knowledge graph rendered 53 nodes; four selected-path edges animated, and
+    selecting No highlight stopped those edge animations.
+  - Eligibility evaluation rendered its three real checks.
+  - Comparison switched between unified and structured-field views.
+  - Administrator impact simulation displayed its actual result; the demo
+    persona was restored to Student afterward.
+- Post-fix checks confirmed route loading, visible React Flow attribution on
+  Overview and Knowledge Graph, and no console errors or failed requests.
+- The PDF worker is not requested during initial Overview loading.
+- Glass card styling was checked in the browser; lint and production build
+  passed after the change.
+- Horizontal overflow stayed clear at 360, 390, 768, 1024, 1366, 1920, and
+  2560 pixel viewport widths.
+- Browser inspection confirmed nine visible sidebar icons have distinct glow
+  colors and transparent backgrounds.
+
+Notes
+-----
+- No animation dependency was added.
+- The PDF.js worker remains a 1.27 MB asset, but it is loaded only when PDF
+  extraction is requested.
+- No standalone test script is defined in package.json; lint, production
+  compilation, and browser smoke checks were used.

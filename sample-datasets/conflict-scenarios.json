@@ -1,0 +1,302 @@
+[
+  {
+    "id": "SCEN-CONFLICT-01",
+    "title": "75% vs 85% attendance thresholds",
+    "topic": "attendance",
+    "sourceClauseIds": [
+      "CL-SYN-X-REG-01-01",
+      "CL-SYN-X-REG-02-03"
+    ],
+    "batchId": "B19-CSE",
+    "asOf": "2024-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-02",
+    "title": "22 vs 26 earned-credit promotion threshold",
+    "topic": "promotion",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-17-01",
+      "CL-SYN-X-AM-18-03"
+    ],
+    "batchId": "B20-CSE",
+    "asOf": "2025-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-03",
+    "title": "7-day vs 10-day registration deadline",
+    "topic": "registration",
+    "sourceClauseIds": [
+      "CL-SYN-X-REG-08-01",
+      "CL-SYN-X-REG-09-03"
+    ],
+    "batchId": "B20-ECE",
+    "asOf": "2026-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-04",
+    "title": "7-day vs 10-day revaluation window",
+    "topic": "revaluation",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-23-03",
+      "CL-SYN-X-REG-11-01"
+    ],
+    "batchId": "B21-CSE",
+    "asOf": "2024-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-05",
+    "title": "Different supplementary eligibility limits",
+    "topic": "supplementary",
+    "sourceClauseIds": [
+      "CL-SYN-X-REG-13-01",
+      "CL-SYN-X-REG-14-03"
+    ],
+    "batchId": "B22-CSE",
+    "asOf": "2025-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-06",
+    "title": "Overlapping effective windows",
+    "topic": "attendance",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-29-02",
+      "CL-SYN-X-AM-30-04"
+    ],
+    "batchId": "B22-ECE",
+    "asOf": "2026-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-07",
+    "title": "University Senate versus Board of Studies authority",
+    "topic": "registration",
+    "sourceClauseIds": [
+      "CL-SYN-X-REG-04-04",
+      "CL-SYN-X-AM-19-01"
+    ],
+    "batchId": "B23-CSE",
+    "asOf": "2024-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-08",
+    "title": "Batch applicability omitted from a draft",
+    "topic": "promotion",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-17-01",
+      "CL-SYN-X-AM-18-03"
+    ],
+    "batchId": "B23-ECE",
+    "asOf": "2025-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-09",
+    "title": "Amendment supersedes a base threshold",
+    "topic": "attendance",
+    "sourceClauseIds": [
+      "CL-SYN-X-REG-07-02",
+      "CL-SYN-X-REG-08-04"
+    ],
+    "batchId": "B24-CSE",
+    "asOf": "2026-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-10",
+    "title": "Transitional exception within defined semesters",
+    "topic": "condonation",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-27-02",
+      "CL-SYN-X-AM-28-04"
+    ],
+    "batchId": "B24-ECE",
+    "asOf": "2024-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-11",
+    "title": "Equal thresholds should not be classified as conflict",
+    "topic": "attendance",
+    "sourceClauseIds": [
+      "CL-SYN-X-REG-12-01",
+      "CL-SYN-X-REG-13-03"
+    ],
+    "batchId": "B25-CSE",
+    "asOf": "2025-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-12",
+    "title": "Backlog limit diverges by scheme",
+    "topic": "backlogs",
+    "sourceClauseIds": [
+      "CL-SYN-X-REG-05-03",
+      "CL-SYN-X-AM-21-02"
+    ],
+    "batchId": "B26-CSE",
+    "asOf": "2026-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-13",
+    "title": "Overlapping examination registration notices",
+    "topic": "exam-schedule",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-21-03",
+      "CL-SYN-X-REG-09-01"
+    ],
+    "batchId": "B19-CSE",
+    "asOf": "2024-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-14",
+    "title": "CGPA threshold differs for scheme scope",
+    "topic": "honours",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-18-01",
+      "CL-SYN-X-AM-19-03"
+    ],
+    "batchId": "B20-CSE",
+    "asOf": "2025-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-15",
+    "title": "Internship length differs between clauses",
+    "topic": "internship",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-23-04",
+      "CL-SYN-X-REG-11-02"
+    ],
+    "batchId": "B20-ECE",
+    "asOf": "2026-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-16",
+    "title": "Future-effective circular overlaps active rule",
+    "topic": "registration",
+    "sourceClauseIds": [
+      "CL-SYN-X-REG-14-02",
+      "CL-SYN-X-REG-15-04"
+    ],
+    "batchId": "B21-CSE",
+    "asOf": "2024-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-17",
+    "title": "Expired circular is outside its validity window",
+    "topic": "revaluation",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-29-04",
+      "CL-SYN-X-REG-01-03"
+    ],
+    "batchId": "B22-CSE",
+    "asOf": "2025-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-18",
+    "title": "Unverified threshold must not affect reasoning",
+    "topic": "attendance",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-29-02",
+      "CL-SYN-X-AM-30-04"
+    ],
+    "batchId": "B22-ECE",
+    "asOf": "2026-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-19",
+    "title": "Draft amendment is excluded until approval",
+    "topic": "promotion",
+    "sourceClauseIds": [
+      "CL-SYN-X-REG-01-02",
+      "CL-SYN-X-REG-02-04"
+    ],
+    "batchId": "B23-CSE",
+    "asOf": "2024-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-20",
+    "title": "Conflicting examination eligibility provisions",
+    "topic": "supplementary",
+    "sourceClauseIds": [
+      "CL-SYN-X-REG-09-04",
+      "CL-SYN-X-AM-24-01"
+    ],
+    "batchId": "B23-ECE",
+    "asOf": "2025-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-21",
+    "title": "Ambiguous branch applicability",
+    "topic": "attendance",
+    "sourceClauseIds": [
+      "CL-SYN-X-REG-07-02",
+      "CL-SYN-X-REG-08-04"
+    ],
+    "batchId": "B24-CSE",
+    "asOf": "2026-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-22",
+    "title": "Permissive exception versus mandatory threshold",
+    "topic": "condonation",
+    "sourceClauseIds": [
+      "CL-SYN-X-REG-05-02",
+      "CL-SYN-X-REG-06-04"
+    ],
+    "batchId": "B24-ECE",
+    "asOf": "2024-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-23",
+    "title": "Invalid lower-authority amendment",
+    "topic": "backlogs",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-22-04",
+      "CL-SYN-X-REG-10-02"
+    ],
+    "batchId": "B25-CSE",
+    "asOf": "2025-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-24",
+    "title": "Different authority levels for same dates",
+    "topic": "exam-schedule",
+    "sourceClauseIds": [
+      "CL-SYN-X-REG-10-03",
+      "CL-SYN-X-AM-26-02"
+    ],
+    "batchId": "B26-CSE",
+    "asOf": "2026-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  },
+  {
+    "id": "SCEN-CONFLICT-25",
+    "title": "Transition rule ends at batch-specific date",
+    "topic": "promotion",
+    "sourceClauseIds": [
+      "CL-SYN-X-REG-01-02",
+      "CL-SYN-X-REG-02-04"
+    ],
+    "batchId": "B19-CSE",
+    "asOf": "2024-07-01",
+    "expectedReview": "Run the actual conflict engine against the loaded clauses; this scenario is not a pre-populated conflict result."
+  }
+]

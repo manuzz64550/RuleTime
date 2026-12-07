@@ -1,0 +1,552 @@
+[
+  {
+    "id": "QA-01",
+    "question": "What is the minimum attendance requirement for B19-CSE?",
+    "topic": "attendance",
+    "batchId": "B19-CSE",
+    "asOf": "2020-01-15",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-01-01"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-02",
+    "question": "Which attendance rule applies to B23-ECE as of 2025-06-01?",
+    "topic": "attendance",
+    "batchId": "B23-ECE",
+    "asOf": "2020-06-01",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-02-03"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-03",
+    "question": "Can attendance shortage be condoned for B20-ECE?",
+    "topic": "condonation",
+    "batchId": "B20-ECE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-05-02"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-04",
+    "question": "How many days before commencement must B24-ECE register?",
+    "topic": "registration",
+    "batchId": "B24-ECE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-20-03"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-05",
+    "question": "What credit threshold applies for promotion in B22-CSE?",
+    "topic": "promotion",
+    "batchId": "B22-CSE",
+    "asOf": "2020-01-15",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-06-01"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-06",
+    "question": "How many outstanding backlogs are allowed for B26-CSE?",
+    "topic": "backlogs",
+    "batchId": "B26-CSE",
+    "asOf": "2020-06-01",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-10-02"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-07",
+    "question": "Who may apply for supplementary examinations in B23-CSE?",
+    "topic": "supplementary",
+    "batchId": "B23-CSE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-24-01"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-08",
+    "question": "What is the revaluation application window for B20-CSE?",
+    "topic": "revaluation",
+    "batchId": "B20-CSE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-11-01"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-09",
+    "question": "How long is the exam registration window for B24-CSE?",
+    "topic": "exam-schedule",
+    "batchId": "B24-CSE",
+    "asOf": "2020-01-15",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-27-04"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-10",
+    "question": "What CGPA is required for honours in B21-CSE?",
+    "topic": "honours",
+    "batchId": "B21-CSE",
+    "asOf": "2020-06-01",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-14-04"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-11",
+    "question": "What internship duration is required for B25-CSE?",
+    "topic": "internship",
+    "batchId": "B25-CSE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-28-03"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-12",
+    "question": "Which authority can amend the rules for B22-ECE?",
+    "topic": "amendment-power",
+    "batchId": "B22-ECE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-20-02"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-13",
+    "question": "What attendance rule applied to B19-CSE on 2020-01-15?",
+    "topic": "attendance",
+    "batchId": "B19-CSE",
+    "asOf": "2020-01-15",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-01-01"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-14",
+    "question": "Does an unapproved amendment alter the promotion rule for B23-ECE?",
+    "topic": "promotion",
+    "batchId": "B23-ECE",
+    "asOf": "2020-06-01",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-02-04"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-15",
+    "question": "Which document establishes the registration deadline for B20-ECE?",
+    "topic": "registration",
+    "batchId": "B20-ECE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-20-03"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-16",
+    "question": "Why might two attendance thresholds apply to B24-ECE?",
+    "topic": "attendance",
+    "batchId": "B24-ECE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-19-04"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-17",
+    "question": "Does an expired notice change revaluation eligibility for B22-CSE?",
+    "topic": "revaluation",
+    "batchId": "B22-CSE",
+    "asOf": "2020-01-15",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-22-01"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-18",
+    "question": "What backlog limit applies to B26-CSE under the active scheme?",
+    "topic": "backlogs",
+    "batchId": "B26-CSE",
+    "asOf": "2020-06-01",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-26-01"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-19",
+    "question": "Is the supplementary rule batch-specific for B23-CSE?",
+    "topic": "supplementary",
+    "batchId": "B23-CSE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-25-03"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-20",
+    "question": "Is there evidence for an honours CGPA requirement for B20-CSE?",
+    "topic": "honours",
+    "batchId": "B20-CSE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-25-04"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-21",
+    "question": "What is the minimum attendance requirement for B24-CSE?",
+    "topic": "attendance",
+    "batchId": "B24-CSE",
+    "asOf": "2020-01-15",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-12-01"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-22",
+    "question": "Which attendance rule applies to B21-CSE as of 2025-06-01?",
+    "topic": "attendance",
+    "batchId": "B21-CSE",
+    "asOf": "2020-06-01",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-13-03"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-23",
+    "question": "Can attendance shortage be condoned for B25-CSE?",
+    "topic": "condonation",
+    "batchId": "B25-CSE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-05-02"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-24",
+    "question": "How many days before commencement must B22-ECE register?",
+    "topic": "registration",
+    "batchId": "B22-ECE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-04-04"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-25",
+    "question": "What credit threshold applies for promotion in B19-CSE?",
+    "topic": "promotion",
+    "batchId": "B19-CSE",
+    "asOf": "2020-01-15",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-01-02"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-26",
+    "question": "How many outstanding backlogs are allowed for B23-ECE?",
+    "topic": "backlogs",
+    "batchId": "B23-ECE",
+    "asOf": "2020-06-01",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-10-02"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-27",
+    "question": "Who may apply for supplementary examinations in B20-ECE?",
+    "topic": "supplementary",
+    "batchId": "B20-ECE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-08-02"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-28",
+    "question": "What is the revaluation application window for B24-ECE?",
+    "topic": "revaluation",
+    "batchId": "B24-ECE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-22-01"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-29",
+    "question": "How long is the exam registration window for B22-CSE?",
+    "topic": "exam-schedule",
+    "batchId": "B22-CSE",
+    "asOf": "2020-01-15",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-27-04"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-30",
+    "question": "What CGPA is required for honours in B26-CSE?",
+    "topic": "honours",
+    "batchId": "B26-CSE",
+    "asOf": "2020-06-01",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-08-03"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-31",
+    "question": "What internship duration is required for B23-CSE?",
+    "topic": "internship",
+    "batchId": "B23-CSE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-12-04"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-32",
+    "question": "Which authority can amend the rules for B20-CSE?",
+    "topic": "amendment-power",
+    "batchId": "B20-CSE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-27-05"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-33",
+    "question": "What attendance rule applied to B24-CSE on 2020-01-15?",
+    "topic": "attendance",
+    "batchId": "B24-CSE",
+    "asOf": "2020-01-15",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-12-01"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-34",
+    "question": "Does an unapproved amendment alter the promotion rule for B21-CSE?",
+    "topic": "promotion",
+    "batchId": "B21-CSE",
+    "asOf": "2020-06-01",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-13-04"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-35",
+    "question": "Which document establishes the registration deadline for B25-CSE?",
+    "topic": "registration",
+    "batchId": "B25-CSE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-04-04"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-36",
+    "question": "Why might two attendance thresholds apply to B22-ECE?",
+    "topic": "attendance",
+    "batchId": "B22-ECE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-30-04"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-37",
+    "question": "Does an expired notice change revaluation eligibility for B19-CSE?",
+    "topic": "revaluation",
+    "batchId": "B19-CSE",
+    "asOf": "2020-01-15",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-06-02"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-38",
+    "question": "What backlog limit applies to B23-ECE under the active scheme?",
+    "topic": "backlogs",
+    "batchId": "B23-ECE",
+    "asOf": "2020-06-01",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-26-01"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-39",
+    "question": "Is the supplementary rule batch-specific for B20-ECE?",
+    "topic": "supplementary",
+    "batchId": "B20-ECE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-09-04"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-40",
+    "question": "Is there evidence for an honours CGPA requirement for B24-ECE?",
+    "topic": "honours",
+    "batchId": "B24-ECE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-19-03"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-41",
+    "question": "What is the minimum attendance requirement for B22-CSE?",
+    "topic": "attendance",
+    "batchId": "B22-CSE",
+    "asOf": "2020-01-15",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-07-02"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-42",
+    "question": "Which attendance rule applies to B26-CSE as of 2025-06-01?",
+    "topic": "attendance",
+    "batchId": "B26-CSE",
+    "asOf": "2020-06-01",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-08-04"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-43",
+    "question": "Can attendance shortage be condoned for B23-CSE?",
+    "topic": "condonation",
+    "batchId": "B23-CSE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-05-02"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-44",
+    "question": "How many days before commencement must B20-CSE register?",
+    "topic": "registration",
+    "batchId": "B20-CSE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-30-01"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-45",
+    "question": "What credit threshold applies for promotion in B24-CSE?",
+    "topic": "promotion",
+    "batchId": "B24-CSE",
+    "asOf": "2020-01-15",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-12-02"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-46",
+    "question": "How many outstanding backlogs are allowed for B21-CSE?",
+    "topic": "backlogs",
+    "batchId": "B21-CSE",
+    "asOf": "2020-06-01",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-10-02"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-47",
+    "question": "Who may apply for supplementary examinations in B25-CSE?",
+    "topic": "supplementary",
+    "batchId": "B25-CSE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-19-02"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-48",
+    "question": "What is the revaluation application window for B22-ECE?",
+    "topic": "revaluation",
+    "batchId": "B22-ECE",
+    "asOf": "2026-12-02",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-06-02"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-49",
+    "question": "How long is the exam registration window for B19-CSE?",
+    "topic": "exam-schedule",
+    "batchId": "B19-CSE",
+    "asOf": "2020-01-15",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-27-04"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  },
+  {
+    "id": "QA-50",
+    "question": "What CGPA is required for honours in B23-ECE?",
+    "topic": "honours",
+    "batchId": "B23-ECE",
+    "asOf": "2020-06-01",
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-03-04"
+    ],
+    "expectedEvidence": "Verify against the answer evidence returned by the existing rule-based engine; never treat this fixture as a precomputed legal answer."
+  }
+]

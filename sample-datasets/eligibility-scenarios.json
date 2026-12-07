@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ELIG-01",
+    "profileId": "EXT-STU-0001",
+    "batchId": "B19-CSE",
+    "attendance": 68,
+    "creditsEarned": 16,
+    "creditsRegistered": 18,
+    "backlogs": 0,
+    "feePaid": false,
+    "daysBeforeCommencement": 0,
+    "cgpa": 5,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-01-01"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-02",
+    "profileId": "EXT-STU-0002",
+    "batchId": "B20-CSE",
+    "attendance": 74,
+    "creditsEarned": 17,
+    "creditsRegistered": 19,
+    "backlogs": 1,
+    "feePaid": true,
+    "daysBeforeCommencement": 1,
+    "cgpa": 5.1,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-02-03"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-03",
+    "profileId": "EXT-STU-0003",
+    "batchId": "B20-ECE",
+    "attendance": 75,
+    "creditsEarned": 18,
+    "creditsRegistered": 20,
+    "backlogs": 2,
+    "feePaid": true,
+    "daysBeforeCommencement": 2,
+    "cgpa": 5.2,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-18-02"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-04",
+    "profileId": "EXT-STU-0004",
+    "batchId": "B21-CSE",
+    "attendance": 78,
+    "creditsEarned": 19,
+    "creditsRegistered": 21,
+    "backlogs": 3,
+    "feePaid": true,
+    "daysBeforeCommencement": 3,
+    "cgpa": 5.3,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-19-04"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-05",
+    "profileId": "EXT-STU-0005",
+    "batchId": "B22-CSE",
+    "attendance": 84,
+    "creditsEarned": 20,
+    "creditsRegistered": 22,
+    "backlogs": 4,
+    "feePaid": true,
+    "daysBeforeCommencement": 4,
+    "cgpa": 5.4,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-07-02"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-06",
+    "profileId": "EXT-STU-0006",
+    "batchId": "B22-ECE",
+    "attendance": 85,
+    "creditsEarned": 21,
+    "creditsRegistered": 23,
+    "backlogs": 5,
+    "feePaid": false,
+    "daysBeforeCommencement": 5,
+    "cgpa": 5.5,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-08-04"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-07",
+    "profileId": "EXT-STU-0007",
+    "batchId": "B23-CSE",
+    "attendance": 90,
+    "creditsEarned": 22,
+    "creditsRegistered": 24,
+    "backlogs": 6,
+    "feePaid": true,
+    "daysBeforeCommencement": 6,
+    "cgpa": 5.6,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-23-01"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-08",
+    "profileId": "EXT-STU-0008",
+    "batchId": "B23-ECE",
+    "attendance": 68,
+    "creditsEarned": 23,
+    "creditsRegistered": 25,
+    "backlogs": 0,
+    "feePaid": true,
+    "daysBeforeCommencement": 7,
+    "cgpa": 5.7,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-24-03"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-09",
+    "profileId": "EXT-STU-0009",
+    "batchId": "B24-CSE",
+    "attendance": 74,
+    "creditsEarned": 24,
+    "creditsRegistered": 26,
+    "backlogs": 1,
+    "feePaid": true,
+    "daysBeforeCommencement": 8,
+    "cgpa": 5.8,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-12-01"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-10",
+    "profileId": "EXT-STU-0010",
+    "batchId": "B24-ECE",
+    "attendance": 75,
+    "creditsEarned": 25,
+    "creditsRegistered": 27,
+    "backlogs": 2,
+    "feePaid": true,
+    "daysBeforeCommencement": 9,
+    "cgpa": 5.9,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-13-03"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-11",
+    "profileId": "EXT-STU-0011",
+    "batchId": "B25-CSE",
+    "attendance": 78,
+    "creditsEarned": 26,
+    "creditsRegistered": 28,
+    "backlogs": 3,
+    "feePaid": false,
+    "daysBeforeCommencement": 10,
+    "cgpa": 6,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-29-02"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-12",
+    "profileId": "EXT-STU-0012",
+    "batchId": "B26-CSE",
+    "attendance": 84,
+    "creditsEarned": 27,
+    "creditsRegistered": 29,
+    "backlogs": 4,
+    "feePaid": true,
+    "daysBeforeCommencement": 11,
+    "cgpa": 6.1,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-30-04"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-13",
+    "profileId": "EXT-STU-0013",
+    "batchId": "B19-CSE",
+    "attendance": 85,
+    "creditsEarned": 28,
+    "creditsRegistered": 18,
+    "backlogs": 5,
+    "feePaid": true,
+    "daysBeforeCommencement": 0,
+    "cgpa": 6.2,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-01-01"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-14",
+    "profileId": "EXT-STU-0014",
+    "batchId": "B20-CSE",
+    "attendance": 90,
+    "creditsEarned": 16,
+    "creditsRegistered": 19,
+    "backlogs": 6,
+    "feePaid": true,
+    "daysBeforeCommencement": 1,
+    "cgpa": 6.3,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-02-03"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-15",
+    "profileId": "EXT-STU-0015",
+    "batchId": "B20-ECE",
+    "attendance": 68,
+    "creditsEarned": 17,
+    "creditsRegistered": 20,
+    "backlogs": 0,
+    "feePaid": true,
+    "daysBeforeCommencement": 2,
+    "cgpa": 6.4,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-18-02"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-16",
+    "profileId": "EXT-STU-0016",
+    "batchId": "B21-CSE",
+    "attendance": 74,
+    "creditsEarned": 18,
+    "creditsRegistered": 21,
+    "backlogs": 1,
+    "feePaid": false,
+    "daysBeforeCommencement": 3,
+    "cgpa": 6.5,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-19-04"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-17",
+    "profileId": "EXT-STU-0017",
+    "batchId": "B22-CSE",
+    "attendance": 75,
+    "creditsEarned": 19,
+    "creditsRegistered": 22,
+    "backlogs": 2,
+    "feePaid": true,
+    "daysBeforeCommencement": 4,
+    "cgpa": 6.6,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-07-02"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-18",
+    "profileId": "EXT-STU-0018",
+    "batchId": "B22-ECE",
+    "attendance": 78,
+    "creditsEarned": 20,
+    "creditsRegistered": 23,
+    "backlogs": 3,
+    "feePaid": true,
+    "daysBeforeCommencement": 5,
+    "cgpa": 6.7,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-08-04"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-19",
+    "profileId": "EXT-STU-0019",
+    "batchId": "B23-CSE",
+    "attendance": 84,
+    "creditsEarned": 21,
+    "creditsRegistered": 24,
+    "backlogs": 4,
+    "feePaid": true,
+    "daysBeforeCommencement": 6,
+    "cgpa": 6.8,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-23-01"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-20",
+    "profileId": "EXT-STU-0020",
+    "batchId": "B23-ECE",
+    "attendance": 85,
+    "creditsEarned": 22,
+    "creditsRegistered": 25,
+    "backlogs": 5,
+    "feePaid": true,
+    "daysBeforeCommencement": 7,
+    "cgpa": 6.9,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-24-03"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-21",
+    "profileId": "EXT-STU-0021",
+    "batchId": "B24-CSE",
+    "attendance": 90,
+    "creditsEarned": 23,
+    "creditsRegistered": 26,
+    "backlogs": 6,
+    "feePaid": false,
+    "daysBeforeCommencement": 8,
+    "cgpa": 7,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-12-01"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-22",
+    "profileId": "EXT-STU-0022",
+    "batchId": "B24-ECE",
+    "attendance": 68,
+    "creditsEarned": 24,
+    "creditsRegistered": 27,
+    "backlogs": 0,
+    "feePaid": true,
+    "daysBeforeCommencement": 9,
+    "cgpa": 7.1,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-13-03"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-23",
+    "profileId": "EXT-STU-0023",
+    "batchId": "B25-CSE",
+    "attendance": 74,
+    "creditsEarned": 25,
+    "creditsRegistered": 28,
+    "backlogs": 1,
+    "feePaid": true,
+    "daysBeforeCommencement": 10,
+    "cgpa": 7.2,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-29-02"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-24",
+    "profileId": "EXT-STU-0024",
+    "batchId": "B26-CSE",
+    "attendance": 75,
+    "creditsEarned": 26,
+    "creditsRegistered": 29,
+    "backlogs": 2,
+    "feePaid": true,
+    "daysBeforeCommencement": 11,
+    "cgpa": 7.3,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-30-04"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-25",
+    "profileId": "EXT-STU-0025",
+    "batchId": "B19-CSE",
+    "attendance": 78,
+    "creditsEarned": 27,
+    "creditsRegistered": 18,
+    "backlogs": 3,
+    "feePaid": true,
+    "daysBeforeCommencement": 0,
+    "cgpa": 7.4,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-01-01"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-26",
+    "profileId": "EXT-STU-0026",
+    "batchId": "B20-CSE",
+    "attendance": 84,
+    "creditsEarned": 28,
+    "creditsRegistered": 19,
+    "backlogs": 4,
+    "feePaid": false,
+    "daysBeforeCommencement": 1,
+    "cgpa": 7.5,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-02-03"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-27",
+    "profileId": "EXT-STU-0027",
+    "batchId": "B20-ECE",
+    "attendance": 85,
+    "creditsEarned": 16,
+    "creditsRegistered": 20,
+    "backlogs": 5,
+    "feePaid": true,
+    "daysBeforeCommencement": 2,
+    "cgpa": 7.6,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-18-02"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-28",
+    "profileId": "EXT-STU-0028",
+    "batchId": "B21-CSE",
+    "attendance": 90,
+    "creditsEarned": 17,
+    "creditsRegistered": 21,
+    "backlogs": 6,
+    "feePaid": true,
+    "daysBeforeCommencement": 3,
+    "cgpa": 7.7,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-AM-19-04"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-29",
+    "profileId": "EXT-STU-0029",
+    "batchId": "B22-CSE",
+    "attendance": 68,
+    "creditsEarned": 18,
+    "creditsRegistered": 22,
+    "backlogs": 0,
+    "feePaid": true,
+    "daysBeforeCommencement": 4,
+    "cgpa": 7.8,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-07-02"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  },
+  {
+    "id": "ELIG-30",
+    "profileId": "EXT-STU-0030",
+    "batchId": "B22-ECE",
+    "attendance": 74,
+    "creditsEarned": 19,
+    "creditsRegistered": 23,
+    "backlogs": 1,
+    "feePaid": true,
+    "daysBeforeCommencement": 5,
+    "cgpa": 7.9,
+    "checks": [
+      "exam",
+      "registration",
+      "promotion"
+    ],
+    "expectedEvidenceClauseIds": [
+      "CL-SYN-X-REG-08-04"
+    ],
+    "expectedStatus": "compute-from-active-clauses"
+  }
+]

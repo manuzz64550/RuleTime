@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ADMIN-RES-01",
+    "conflictScenarioId": "SCEN-CONFLICT-01",
+    "action": "acknowledged",
+    "roleRequired": "administrator",
+    "rationale": "Synthetic review exercise 1; apply only through the authorized application workflow."
+  },
+  {
+    "id": "ADMIN-RES-02",
+    "conflictScenarioId": "SCEN-CONFLICT-02",
+    "action": "resolved",
+    "roleRequired": "administrator",
+    "rationale": "Synthetic review exercise 2; apply only through the authorized application workflow."
+  },
+  {
+    "id": "ADMIN-RES-03",
+    "conflictScenarioId": "SCEN-CONFLICT-03",
+    "action": "rejected",
+    "roleRequired": "administrator",
+    "rationale": "Synthetic review exercise 3; apply only through the authorized application workflow."
+  },
+  {
+    "id": "ADMIN-RES-04",
+    "conflictScenarioId": "SCEN-CONFLICT-04",
+    "action": "ambiguous",
+    "roleRequired": "administrator",
+    "rationale": "Synthetic review exercise 4; apply only through the authorized application workflow."
+  },
+  {
+    "id": "ADMIN-RES-05",
+    "conflictScenarioId": "SCEN-CONFLICT-05",
+    "action": "date-split",
+    "roleRequired": "administrator",
+    "rationale": "Synthetic review exercise 5; apply only through the authorized application workflow."
+  },
+  {
+    "id": "ADMIN-RES-06",
+    "conflictScenarioId": "SCEN-CONFLICT-06",
+    "action": "acknowledged",
+    "roleRequired": "administrator",
+    "rationale": "Synthetic review exercise 6; apply only through the authorized application workflow."
+  },
+  {
+    "id": "ADMIN-RES-07",
+    "conflictScenarioId": "SCEN-CONFLICT-07",
+    "action": "resolved",
+    "roleRequired": "administrator",
+    "rationale": "Synthetic review exercise 7; apply only through the authorized application workflow."
+  },
+  {
+    "id": "ADMIN-RES-08",
+    "conflictScenarioId": "SCEN-CONFLICT-08",
+    "action": "rejected",
+    "roleRequired": "administrator",
+    "rationale": "Synthetic review exercise 8; apply only through the authorized application workflow."
+  },
+  {
+    "id": "ADMIN-RES-09",
+    "conflictScenarioId": "SCEN-CONFLICT-09",
+    "action": "ambiguous",
+    "roleRequired": "administrator",
+    "rationale": "Synthetic review exercise 9; apply only through the authorized application workflow."
+  },
+  {
+    "id": "ADMIN-RES-10",
+    "conflictScenarioId": "SCEN-CONFLICT-10",
+    "action": "date-split",
+    "roleRequired": "administrator",
+    "rationale": "Synthetic review exercise 10; apply only through the authorized application workflow."
+  }
+]

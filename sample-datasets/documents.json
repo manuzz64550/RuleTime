@@ -1,0 +1,1380 @@
+[
+  {
+    "id": "SYN-X-REG-01",
+    "code": "SYN/X/REG/01",
+    "title": "Demonstration Regulation 01 — Scheme 2019",
+    "type": "regulation",
+    "authority": "University Senate",
+    "authorityRank": 5,
+    "schemeIds": [
+      "SCHEME-2019"
+    ],
+    "batchIds": [
+      "B19-CSE"
+    ],
+    "publicationDate": "2020-01-01",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "status": "active",
+    "version": "1.0",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Demonstration Regulation 01 — Scheme 2019 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "verifiedBy": "Synthetic dataset verifier",
+    "verifiedAt": "2020-01-01",
+    "supersedes": [],
+    "amends": [],
+    "amendedBy": [
+      "SYN-X-AM-16"
+    ],
+    "references": [],
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2020-01-01",
+        "note": "Generated synthetic demonstration version",
+        "status": "active"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-REG-01.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2019"
+    ]
+  },
+  {
+    "id": "SYN-X-AM-16",
+    "code": "SYN/X/AM/16",
+    "title": "Amendment 16 — Scheme 2019",
+    "type": "amendment",
+    "authority": "Board of Studies",
+    "authorityRank": 2,
+    "schemeIds": [
+      "SCHEME-2019"
+    ],
+    "batchIds": [
+      "B19-CSE"
+    ],
+    "publicationDate": "2021-04-21",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "status": "active",
+    "version": "1.1",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Amendment 16 — Scheme 2019 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "verifiedBy": "Synthetic dataset verifier",
+    "verifiedAt": "2021-04-21",
+    "supersedes": [],
+    "amends": [
+      "SYN-X-REG-01"
+    ],
+    "amendedBy": [],
+    "references": [
+      "SYN-X-REG-01"
+    ],
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2021-04-21",
+        "note": "Generated synthetic demonstration version",
+        "status": "active"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-AM-16.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2019"
+    ]
+  },
+  {
+    "id": "SYN-X-REG-02",
+    "code": "SYN/X/REG/02",
+    "title": "Demonstration Regulation 02 — Scheme 2019",
+    "type": "regulation",
+    "authority": "University Senate",
+    "authorityRank": 5,
+    "schemeIds": [
+      "SCHEME-2019"
+    ],
+    "batchIds": [
+      "B20-CSE"
+    ],
+    "publicationDate": "2021-02-04",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "status": "active",
+    "version": "1.0",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Demonstration Regulation 02 — Scheme 2019 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "verifiedBy": "Synthetic dataset verifier",
+    "verifiedAt": "2021-02-04",
+    "supersedes": [],
+    "amends": [],
+    "amendedBy": [
+      "SYN-X-AM-17"
+    ],
+    "references": [],
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2021-02-04",
+        "note": "Generated synthetic demonstration version",
+        "status": "active"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-REG-02.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2019"
+    ]
+  },
+  {
+    "id": "SYN-X-AM-17",
+    "code": "SYN/X/AM/17",
+    "title": "Amendment 17 — Scheme 2019",
+    "type": "amendment",
+    "authority": "Academic Council",
+    "authorityRank": 4,
+    "schemeIds": [
+      "SCHEME-2019"
+    ],
+    "batchIds": [
+      "B20-CSE"
+    ],
+    "publicationDate": "2022-05-24",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "status": "active",
+    "version": "1.1",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Amendment 17 — Scheme 2019 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "verifiedBy": "Synthetic dataset verifier",
+    "verifiedAt": "2022-05-24",
+    "supersedes": [],
+    "amends": [
+      "SYN-X-REG-02"
+    ],
+    "amendedBy": [],
+    "references": [
+      "SYN-X-REG-02"
+    ],
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2022-05-24",
+        "note": "Generated synthetic demonstration version",
+        "status": "active"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-AM-17.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2019"
+    ]
+  },
+  {
+    "id": "SYN-X-REG-03",
+    "code": "SYN/X/REG/03",
+    "title": "Demonstration Regulation 03 — Scheme 2019",
+    "type": "regulation",
+    "authority": "University Senate",
+    "authorityRank": 5,
+    "schemeIds": [
+      "SCHEME-2019"
+    ],
+    "batchIds": [
+      "B20-ECE"
+    ],
+    "publicationDate": "2022-03-07",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "status": "active",
+    "version": "1.0",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Demonstration Regulation 03 — Scheme 2019 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "verifiedBy": "Synthetic dataset verifier",
+    "verifiedAt": "2022-03-07",
+    "supersedes": [],
+    "amends": [],
+    "amendedBy": [
+      "SYN-X-AM-18"
+    ],
+    "references": [],
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2022-03-07",
+        "note": "Generated synthetic demonstration version",
+        "status": "active"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-REG-03.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2019"
+    ]
+  },
+  {
+    "id": "SYN-X-AM-18",
+    "code": "SYN/X/AM/18",
+    "title": "Amendment 18 — Scheme 2019",
+    "type": "amendment",
+    "authority": "Board of Studies",
+    "authorityRank": 2,
+    "schemeIds": [
+      "SCHEME-2019"
+    ],
+    "batchIds": [
+      "B20-ECE"
+    ],
+    "publicationDate": "2023-06-02",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "status": "superseded",
+    "version": "1.1",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Amendment 18 — Scheme 2019 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [
+      "SYN-X-REG-03"
+    ],
+    "amendedBy": [],
+    "references": [
+      "SYN-X-REG-03"
+    ],
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2023-06-02",
+        "note": "Generated synthetic demonstration version",
+        "status": "superseded"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-AM-18.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2019"
+    ]
+  },
+  {
+    "id": "SYN-X-REG-04",
+    "code": "SYN/X/REG/04",
+    "title": "Demonstration Regulation 04 — Scheme 2021",
+    "type": "regulation",
+    "authority": "University Senate",
+    "authorityRank": 5,
+    "schemeIds": [
+      "SCHEME-2021"
+    ],
+    "batchIds": [
+      "B21-CSE"
+    ],
+    "publicationDate": "2023-04-10",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "status": "superseded",
+    "version": "1.0",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Demonstration Regulation 04 — Scheme 2021 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [],
+    "amendedBy": [
+      "SYN-X-AM-19"
+    ],
+    "references": [],
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2023-04-10",
+        "note": "Generated synthetic demonstration version",
+        "status": "superseded"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-REG-04.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2021"
+    ]
+  },
+  {
+    "id": "SYN-X-AM-19",
+    "code": "SYN/X/AM/19",
+    "title": "Amendment 19 — Scheme 2021",
+    "type": "amendment",
+    "authority": "Academic Council",
+    "authorityRank": 4,
+    "schemeIds": [
+      "SCHEME-2021"
+    ],
+    "batchIds": [
+      "B21-CSE"
+    ],
+    "publicationDate": "2024-07-05",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "status": "under-review",
+    "version": "1.1",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Amendment 19 — Scheme 2021 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [
+      "SYN-X-REG-04"
+    ],
+    "amendedBy": [],
+    "references": [
+      "SYN-X-REG-04"
+    ],
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2024-07-05",
+        "note": "Generated synthetic demonstration version",
+        "status": "under-review"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-AM-19.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2021"
+    ]
+  },
+  {
+    "id": "SYN-X-REG-05",
+    "code": "SYN/X/REG/05",
+    "title": "Demonstration Regulation 05 — Scheme 2021",
+    "type": "regulation",
+    "authority": "University Senate",
+    "authorityRank": 5,
+    "schemeIds": [
+      "SCHEME-2021"
+    ],
+    "batchIds": [
+      "B22-CSE"
+    ],
+    "publicationDate": "2024-05-13",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "status": "under-review",
+    "version": "1.0",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Demonstration Regulation 05 — Scheme 2021 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [],
+    "amendedBy": [
+      "SYN-X-AM-20"
+    ],
+    "references": [],
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2024-05-13",
+        "note": "Generated synthetic demonstration version",
+        "status": "under-review"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-REG-05.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2021"
+    ]
+  },
+  {
+    "id": "SYN-X-AM-20",
+    "code": "SYN/X/AM/20",
+    "title": "Amendment 20 — Scheme 2021",
+    "type": "amendment",
+    "authority": "Board of Studies",
+    "authorityRank": 2,
+    "schemeIds": [
+      "SCHEME-2021"
+    ],
+    "batchIds": [
+      "B22-CSE"
+    ],
+    "publicationDate": "2025-08-08",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "status": "pending-verification",
+    "version": "1.1",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Amendment 20 — Scheme 2021 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [
+      "SYN-X-REG-05"
+    ],
+    "amendedBy": [],
+    "references": [
+      "SYN-X-REG-05"
+    ],
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2025-08-08",
+        "note": "Generated synthetic demonstration version",
+        "status": "pending-verification"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-AM-20.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2021"
+    ]
+  },
+  {
+    "id": "SYN-X-REG-06",
+    "code": "SYN/X/REG/06",
+    "title": "Demonstration Regulation 06 — Scheme 2021",
+    "type": "regulation",
+    "authority": "University Senate",
+    "authorityRank": 5,
+    "schemeIds": [
+      "SCHEME-2021"
+    ],
+    "batchIds": [
+      "B22-ECE"
+    ],
+    "publicationDate": "2025-06-16",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "status": "pending-verification",
+    "version": "1.0",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Demonstration Regulation 06 — Scheme 2021 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [],
+    "amendedBy": [
+      "SYN-X-AM-21"
+    ],
+    "references": [],
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2025-06-16",
+        "note": "Generated synthetic demonstration version",
+        "status": "pending-verification"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-REG-06.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2021"
+    ]
+  },
+  {
+    "id": "SYN-X-AM-21",
+    "code": "SYN/X/AM/21",
+    "title": "Amendment 21 — Scheme 2021",
+    "type": "amendment",
+    "authority": "Academic Council",
+    "authorityRank": 4,
+    "schemeIds": [
+      "SCHEME-2021"
+    ],
+    "batchIds": [
+      "B22-ECE"
+    ],
+    "publicationDate": "2026-09-11",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "status": "rejected",
+    "version": "1.1",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Amendment 21 — Scheme 2021 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [
+      "SYN-X-REG-06"
+    ],
+    "amendedBy": [],
+    "references": [
+      "SYN-X-REG-06"
+    ],
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2026-09-11",
+        "note": "Generated synthetic demonstration version",
+        "status": "rejected"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-AM-21.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2021"
+    ]
+  },
+  {
+    "id": "SYN-X-REG-07",
+    "code": "SYN/X/REG/07",
+    "title": "Demonstration Regulation 07 — Scheme 2021",
+    "type": "regulation",
+    "authority": "University Senate",
+    "authorityRank": 5,
+    "schemeIds": [
+      "SCHEME-2021"
+    ],
+    "batchIds": [
+      "B23-CSE"
+    ],
+    "publicationDate": "2026-07-19",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "status": "rejected",
+    "version": "1.0",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Demonstration Regulation 07 — Scheme 2021 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [],
+    "amendedBy": [
+      "SYN-X-AM-22"
+    ],
+    "references": [],
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-07-19",
+        "note": "Generated synthetic demonstration version",
+        "status": "rejected"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-REG-07.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2021"
+    ]
+  },
+  {
+    "id": "SYN-X-AM-22",
+    "code": "SYN/X/AM/22",
+    "title": "Amendment 22 — Scheme 2021",
+    "type": "amendment",
+    "authority": "Board of Studies",
+    "authorityRank": 2,
+    "schemeIds": [
+      "SCHEME-2021"
+    ],
+    "batchIds": [
+      "B23-CSE"
+    ],
+    "publicationDate": "2027-10-14",
+    "effectiveStart": "2027-07-01",
+    "effectiveEnd": null,
+    "status": "active",
+    "version": "1.1",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Amendment 22 — Scheme 2021 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "verifiedBy": "Synthetic dataset verifier",
+    "verifiedAt": "2027-10-14",
+    "supersedes": [],
+    "amends": [
+      "SYN-X-REG-07"
+    ],
+    "amendedBy": [],
+    "references": [
+      "SYN-X-REG-07"
+    ],
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2027-10-14",
+        "note": "Generated synthetic demonstration version",
+        "status": "active"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-AM-22.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2021"
+    ]
+  },
+  {
+    "id": "SYN-X-REG-08",
+    "code": "SYN/X/REG/08",
+    "title": "Demonstration Regulation 08 — Scheme 2021",
+    "type": "regulation",
+    "authority": "University Senate",
+    "authorityRank": 5,
+    "schemeIds": [
+      "SCHEME-2021"
+    ],
+    "batchIds": [
+      "B23-ECE"
+    ],
+    "publicationDate": "2020-08-22",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "status": "active",
+    "version": "1.0",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Demonstration Regulation 08 — Scheme 2021 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "verifiedBy": "Synthetic dataset verifier",
+    "verifiedAt": "2020-08-22",
+    "supersedes": [],
+    "amends": [],
+    "amendedBy": [
+      "SYN-X-AM-23"
+    ],
+    "references": [],
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2020-08-22",
+        "note": "Generated synthetic demonstration version",
+        "status": "active"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-REG-08.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2021"
+    ]
+  },
+  {
+    "id": "SYN-X-AM-23",
+    "code": "SYN/X/AM/23",
+    "title": "Amendment 23 — Scheme 2021",
+    "type": "amendment",
+    "authority": "Academic Council",
+    "authorityRank": 4,
+    "schemeIds": [
+      "SCHEME-2021"
+    ],
+    "batchIds": [
+      "B23-ECE"
+    ],
+    "publicationDate": "2021-11-17",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "status": "active",
+    "version": "1.1",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Amendment 23 — Scheme 2021 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "verifiedBy": "Synthetic dataset verifier",
+    "verifiedAt": "2021-11-17",
+    "supersedes": [],
+    "amends": [
+      "SYN-X-REG-08"
+    ],
+    "amendedBy": [],
+    "references": [
+      "SYN-X-REG-08"
+    ],
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2021-11-17",
+        "note": "Generated synthetic demonstration version",
+        "status": "active"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-AM-23.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2021"
+    ]
+  },
+  {
+    "id": "SYN-X-REG-09",
+    "code": "SYN/X/REG/09",
+    "title": "Demonstration Regulation 09 — Scheme 2024",
+    "type": "regulation",
+    "authority": "University Senate",
+    "authorityRank": 5,
+    "schemeIds": [
+      "SCHEME-2024"
+    ],
+    "batchIds": [
+      "B24-CSE"
+    ],
+    "publicationDate": "2021-09-25",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "status": "active",
+    "version": "1.0",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Demonstration Regulation 09 — Scheme 2024 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "verifiedBy": "Synthetic dataset verifier",
+    "verifiedAt": "2021-09-25",
+    "supersedes": [],
+    "amends": [],
+    "amendedBy": [
+      "SYN-X-AM-24"
+    ],
+    "references": [],
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2021-09-25",
+        "note": "Generated synthetic demonstration version",
+        "status": "active"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-REG-09.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2024"
+    ]
+  },
+  {
+    "id": "SYN-X-AM-24",
+    "code": "SYN/X/AM/24",
+    "title": "Amendment 24 — Scheme 2024",
+    "type": "amendment",
+    "authority": "Board of Studies",
+    "authorityRank": 2,
+    "schemeIds": [
+      "SCHEME-2024"
+    ],
+    "batchIds": [
+      "B24-CSE"
+    ],
+    "publicationDate": "2022-12-20",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "status": "active",
+    "version": "1.1",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Amendment 24 — Scheme 2024 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "verifiedBy": "Synthetic dataset verifier",
+    "verifiedAt": "2022-12-20",
+    "supersedes": [],
+    "amends": [
+      "SYN-X-REG-09"
+    ],
+    "amendedBy": [],
+    "references": [
+      "SYN-X-REG-09"
+    ],
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2022-12-20",
+        "note": "Generated synthetic demonstration version",
+        "status": "active"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-AM-24.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2024"
+    ]
+  },
+  {
+    "id": "SYN-X-REG-10",
+    "code": "SYN/X/REG/10",
+    "title": "Demonstration Regulation 10 — Scheme 2024",
+    "type": "regulation",
+    "authority": "University Senate",
+    "authorityRank": 5,
+    "schemeIds": [
+      "SCHEME-2024"
+    ],
+    "batchIds": [
+      "B24-ECE"
+    ],
+    "publicationDate": "2022-10-03",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "status": "active",
+    "version": "1.0",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Demonstration Regulation 10 — Scheme 2024 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "verifiedBy": "Synthetic dataset verifier",
+    "verifiedAt": "2022-10-03",
+    "supersedes": [],
+    "amends": [],
+    "amendedBy": [
+      "SYN-X-AM-25"
+    ],
+    "references": [],
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2022-10-03",
+        "note": "Generated synthetic demonstration version",
+        "status": "active"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-REG-10.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2024"
+    ]
+  },
+  {
+    "id": "SYN-X-AM-25",
+    "code": "SYN/X/AM/25",
+    "title": "Amendment 25 — Scheme 2024",
+    "type": "amendment",
+    "authority": "Academic Council",
+    "authorityRank": 4,
+    "schemeIds": [
+      "SCHEME-2024"
+    ],
+    "batchIds": [
+      "B24-ECE"
+    ],
+    "publicationDate": "2023-01-23",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "status": "superseded",
+    "version": "1.1",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Amendment 25 — Scheme 2024 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [
+      "SYN-X-REG-10"
+    ],
+    "amendedBy": [],
+    "references": [
+      "SYN-X-REG-10"
+    ],
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2023-01-23",
+        "note": "Generated synthetic demonstration version",
+        "status": "superseded"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-AM-25.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2024"
+    ]
+  },
+  {
+    "id": "SYN-X-REG-11",
+    "code": "SYN/X/REG/11",
+    "title": "Demonstration Regulation 11 — Scheme 2024",
+    "type": "regulation",
+    "authority": "University Senate",
+    "authorityRank": 5,
+    "schemeIds": [
+      "SCHEME-2024"
+    ],
+    "batchIds": [
+      "B25-CSE"
+    ],
+    "publicationDate": "2023-11-06",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "status": "superseded",
+    "version": "1.0",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Demonstration Regulation 11 — Scheme 2024 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [],
+    "amendedBy": [
+      "SYN-X-AM-26"
+    ],
+    "references": [],
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2023-11-06",
+        "note": "Generated synthetic demonstration version",
+        "status": "superseded"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-REG-11.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2024"
+    ]
+  },
+  {
+    "id": "SYN-X-AM-26",
+    "code": "SYN/X/AM/26",
+    "title": "Amendment 26 — Scheme 2024",
+    "type": "amendment",
+    "authority": "Board of Studies",
+    "authorityRank": 2,
+    "schemeIds": [
+      "SCHEME-2024"
+    ],
+    "batchIds": [
+      "B25-CSE"
+    ],
+    "publicationDate": "2024-02-01",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "status": "under-review",
+    "version": "1.1",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Amendment 26 — Scheme 2024 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [
+      "SYN-X-REG-11"
+    ],
+    "amendedBy": [],
+    "references": [
+      "SYN-X-REG-11"
+    ],
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2024-02-01",
+        "note": "Generated synthetic demonstration version",
+        "status": "under-review"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-AM-26.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2024"
+    ]
+  },
+  {
+    "id": "SYN-X-REG-12",
+    "code": "SYN/X/REG/12",
+    "title": "Demonstration Regulation 12 — Scheme 2024",
+    "type": "regulation",
+    "authority": "University Senate",
+    "authorityRank": 5,
+    "schemeIds": [
+      "SCHEME-2024"
+    ],
+    "batchIds": [
+      "B26-CSE"
+    ],
+    "publicationDate": "2024-12-09",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "status": "under-review",
+    "version": "1.0",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Demonstration Regulation 12 — Scheme 2024 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [],
+    "amendedBy": [
+      "SYN-X-AM-27"
+    ],
+    "references": [],
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2024-12-09",
+        "note": "Generated synthetic demonstration version",
+        "status": "under-review"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-REG-12.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2024"
+    ]
+  },
+  {
+    "id": "SYN-X-AM-27",
+    "code": "SYN/X/AM/27",
+    "title": "Amendment 27 — Scheme 2024",
+    "type": "amendment",
+    "authority": "Academic Council",
+    "authorityRank": 4,
+    "schemeIds": [
+      "SCHEME-2024"
+    ],
+    "batchIds": [
+      "B26-CSE"
+    ],
+    "publicationDate": "2025-03-04",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "status": "pending-verification",
+    "version": "1.1",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Amendment 27 — Scheme 2024 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [
+      "SYN-X-REG-12"
+    ],
+    "amendedBy": [],
+    "references": [
+      "SYN-X-REG-12"
+    ],
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2025-03-04",
+        "note": "Generated synthetic demonstration version",
+        "status": "pending-verification"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-AM-27.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2024"
+    ]
+  },
+  {
+    "id": "SYN-X-REG-13",
+    "code": "SYN/X/REG/13",
+    "title": "Demonstration Regulation 13 — Scheme 2019",
+    "type": "regulation",
+    "authority": "University Senate",
+    "authorityRank": 5,
+    "schemeIds": [
+      "SCHEME-2019"
+    ],
+    "batchIds": [
+      "B19-CSE"
+    ],
+    "publicationDate": "2025-01-12",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "status": "pending-verification",
+    "version": "1.0",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Demonstration Regulation 13 — Scheme 2019 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [],
+    "amendedBy": [
+      "SYN-X-AM-28"
+    ],
+    "references": [],
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2025-01-12",
+        "note": "Generated synthetic demonstration version",
+        "status": "pending-verification"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-REG-13.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2019"
+    ]
+  },
+  {
+    "id": "SYN-X-AM-28",
+    "code": "SYN/X/AM/28",
+    "title": "Amendment 28 — Scheme 2019",
+    "type": "amendment",
+    "authority": "Board of Studies",
+    "authorityRank": 2,
+    "schemeIds": [
+      "SCHEME-2019"
+    ],
+    "batchIds": [
+      "B19-CSE"
+    ],
+    "publicationDate": "2026-04-07",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "status": "rejected",
+    "version": "1.1",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Amendment 28 — Scheme 2019 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [
+      "SYN-X-REG-13"
+    ],
+    "amendedBy": [],
+    "references": [
+      "SYN-X-REG-13"
+    ],
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2026-04-07",
+        "note": "Generated synthetic demonstration version",
+        "status": "rejected"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-AM-28.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2019"
+    ]
+  },
+  {
+    "id": "SYN-X-REG-14",
+    "code": "SYN/X/REG/14",
+    "title": "Demonstration Regulation 14 — Scheme 2019",
+    "type": "regulation",
+    "authority": "University Senate",
+    "authorityRank": 5,
+    "schemeIds": [
+      "SCHEME-2019"
+    ],
+    "batchIds": [
+      "B20-CSE"
+    ],
+    "publicationDate": "2026-02-15",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "status": "rejected",
+    "version": "1.0",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Demonstration Regulation 14 — Scheme 2019 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "supersedes": [],
+    "amends": [],
+    "amendedBy": [
+      "SYN-X-AM-29"
+    ],
+    "references": [],
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-02-15",
+        "note": "Generated synthetic demonstration version",
+        "status": "rejected"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-REG-14.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2019"
+    ]
+  },
+  {
+    "id": "SYN-X-AM-29",
+    "code": "SYN/X/AM/29",
+    "title": "Amendment 29 — Scheme 2019",
+    "type": "amendment",
+    "authority": "Academic Council",
+    "authorityRank": 4,
+    "schemeIds": [
+      "SCHEME-2019"
+    ],
+    "batchIds": [
+      "B20-CSE"
+    ],
+    "publicationDate": "2027-05-10",
+    "effectiveStart": "2027-07-01",
+    "effectiveEnd": null,
+    "status": "active",
+    "version": "1.1",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Amendment 29 — Scheme 2019 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "verifiedBy": "Synthetic dataset verifier",
+    "verifiedAt": "2027-05-10",
+    "supersedes": [],
+    "amends": [
+      "SYN-X-REG-14"
+    ],
+    "amendedBy": [],
+    "references": [
+      "SYN-X-REG-14"
+    ],
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2027-05-10",
+        "note": "Generated synthetic demonstration version",
+        "status": "active"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-AM-29.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2019"
+    ]
+  },
+  {
+    "id": "SYN-X-REG-15",
+    "code": "SYN/X/REG/15",
+    "title": "Demonstration Regulation 15 — Scheme 2019",
+    "type": "regulation",
+    "authority": "University Senate",
+    "authorityRank": 5,
+    "schemeIds": [
+      "SCHEME-2019"
+    ],
+    "batchIds": [
+      "B20-ECE"
+    ],
+    "publicationDate": "2020-03-18",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "status": "active",
+    "version": "1.0",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Demonstration Regulation 15 — Scheme 2019 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "verifiedBy": "Synthetic dataset verifier",
+    "verifiedAt": "2020-03-18",
+    "supersedes": [],
+    "amends": [],
+    "amendedBy": [
+      "SYN-X-AM-30"
+    ],
+    "references": [],
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2020-03-18",
+        "note": "Generated synthetic demonstration version",
+        "status": "active"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-REG-15.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2019"
+    ]
+  },
+  {
+    "id": "SYN-X-AM-30",
+    "code": "SYN/X/AM/30",
+    "title": "Amendment 30 — Scheme 2019",
+    "type": "amendment",
+    "authority": "Board of Studies",
+    "authorityRank": 2,
+    "schemeIds": [
+      "SCHEME-2019"
+    ],
+    "batchIds": [
+      "B20-ECE"
+    ],
+    "publicationDate": "2021-06-13",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "status": "active",
+    "version": "1.1",
+    "pages": 1,
+    "fileSize": "4 KB",
+    "summary": "SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION. Amendment 30 — Scheme 2019 contains fictional academic thresholds for software demonstrations only.",
+    "uploadedBy": "Synthetic dataset generator",
+    "verifiedBy": "Synthetic dataset verifier",
+    "verifiedAt": "2021-06-13",
+    "supersedes": [],
+    "amends": [
+      "SYN-X-REG-15"
+    ],
+    "amendedBy": [],
+    "references": [
+      "SYN-X-REG-15"
+    ],
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2021-06-13",
+        "note": "Generated synthetic demonstration version",
+        "status": "active"
+      }
+    ],
+    "origin": "seed",
+    "fileName": "SYN-X-AM-30.pdf",
+    "tags": [
+      "synthetic",
+      "supplemental",
+      "SCHEME-2019"
+    ]
+  }
+]

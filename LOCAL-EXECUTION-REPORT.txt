@@ -1,0 +1,154 @@
+RuleTime - Local Execution and Verification Report
+==================================================
+
+Environment
+-----------
+Windows 11; Node.js v24.22.3; npm v11.19.1.
+The app remains a React/Vite client-side prototype. No server, database, OCR,
+external LLM, or production authentication service was added.
+
+Final status
+------------
+PASS  npm ci (completed after stopping a process that held a dependency file)
+PASS  npm run build (TypeScript and Vite production build)
+PASS  npm run lint
+PASS  npm audit (0 vulnerabilities at the time checked)
+PASS  node local-tools/check-engine.cjs (17/17 reasoning regressions)
+PASS  node local-tools/validate-sample-datasets.cjs
+PASS  node local-tools/check-sample-datasets.cjs
+PASS  Fixed-seed regeneration reproduced supplemental-bundle.json byte-for-byte
+      (SHA-256 781802B0213ECABB72F2569FDA46D9ADD5DA61996A3A58585E9CEDD406A2C7A0).
+PASS  Production preview returned HTTP 200 on localhost:4173.
+PASS  Isolated production proxy returned the app on localhost:4174 and removed
+      the original tracking snippets from its HTML response.
+PASS  Final production browser route smoke covered Overview, Ask, Library,
+      Timeline, Knowledge Graph, Comparison, Eligibility, Bookmarks, Settings,
+      and Reports without a page exception during the observed route runs.
+PASS  Student access to /administration redirected to the Unauthorized page.
+PASS  Faculty and Student remained their authenticated roles after demo-data
+      reset. Faculty review access and administrator access were checked in
+      the earlier production-browser pass.
+PASS  Final Overview responsive smoke: mobile 390px (body scroll width 390),
+      tablet 768px (768), desktop 1280px (1280); no page exceptions.
+
+Build note: Vite reports the main application chunk at approximately 929 kB
+minified, above its 900 kB warning threshold. The build succeeds; chunk
+splitting was not attempted because it is outside the requested functional
+fixes.
+
+Preserved baseline and generated data
+-------------------------------------
+Verified baseline: 23 documents, 57 clauses, 3 schemes, 12 batches, 320
+synthetic cohort profiles, 6 user records, 3 bookmarks, 5 notifications and
+1 clarification request. Runtime conflict detection on the baseline yields
+16 conflicts, with 4 seed decisions and 7 audit entries.
+
+The fixed-seed supplemental pack contains 30 documents, 150 clauses and 500
+profiles, plus 25 conflict, 50 Q&A, 30 eligibility, 15 amendment, 10
+administrative-resolution and 10 comparison scenarios. IDs and relationships
+validate without duplicates or broken references. Engine smoke tests executed
+50 questions, 30 eligibility profiles, 15 amendment validations and 10
+comparisons; the impact simulation evaluated 40 profiles. It detected 74
+conflicts from the sample data; no precomputed conflict results were imported.
+Equal thresholds remain non-conflicting.
+
+The 86 generated dataset files include JSON, CSV, TXT, Markdown, 10
+text-extractable PDF documents, and malformed, no-text, empty, and unsupported
+upload fixtures. Import uses Settings > Data > Import state and
+sample-datasets\supplemental-bundle.json. Import is idempotent; Reset demo
+data restores the baseline and does not sign out the current demo user.
+Every generated regulation is fictional and intended only for demonstration.
+
+Reasoning and ingestion regressions
+-----------------------------------
+The existing engine regressions cover effective-date precedence, expired
+documents, authority hierarchy, valid and invalid supersession, transitional
+exceptions, ambiguity, unverified documents, eligibility and insufficient
+evidence. Added regressions ensure dates written in a question override the
+date picker, and unevaluated qualitative eligibility rules do not become an
+automatic Eligible result.
+
+In the production-browser ingestion pass, PDF.js extracted text from the
+existing sample PDF and generated text-based PDF/TXT examples. Empty text,
+malformed/no-text PDFs, unsupported DOCX and duplicate document codes were
+rejected. OCR is not supported; scanned image-only PDFs cannot be ingested as
+extractable text. Unverified documents do not influence reasoning.
+
+Browser evidence
+----------------
+Screenshots are in verification-screenshots\:
+  production-dashboard.png
+  production-ask.png
+  production-graph.png
+  production-reports.png
+  production-mobile.png
+  production-tablet.png
+  production-desktop.png
+
+The isolated proxy is for local testing only. It strips the DesignArena
+recording/tracking tags and external font links from the served HTML and uses
+CSP to block external connections. The original index.html remains unchanged;
+direct preview/development origins may still attempt those external requests.
+
+Known limitations and incomplete acceptance items
+--------------------------------------------------
+This was not an exhaustive manual verification of every workflow listed in the
+request. Route smoke and engine-specific automated tests ran, but not every
+combination of registration, password reset, all role permissions, document
+comparison, timeline filters, conflict-resolution action, graph gesture,
+setting, export file and persistence/restart scenario was exercised in the
+final browser session.
+
+The Reports page and Markdown/CSV/JSON export controls rendered with live
+baseline data. The integrated browser harness did not expose a Playwright
+download event, so the resulting downloaded files could not be independently
+opened and validated here. Do not treat that export assertion as passed.
+Authentication and email verification are simulated in browser storage, not
+production security or real email delivery. No browser-restart persistence
+test or full Playwright suite was added. Third-party tracking remains in the
+original HTML and is blocked only by the isolated proxy.
+
+Files changed and added
+-----------------------
+Modified existing files (with reason):
+  package-lock.json - compatible locked dependency remediation; package.json
+    ranges were not changed.
+  src/services/reasoning/queryEngine.ts - question date takes precedence over
+    the default date picker.
+  src/pages/Timeline.tsx - honors the scheme query parameter.
+  src/services/ingestion/ingest.ts - preserves extracted pages and rejects
+    failed or empty text extraction instead of saving false-success metadata.
+  src/services/reasoning/eligibility.ts - qualitative unevaluated rules produce
+    insufficient evidence.
+  src/services/reasoning/tests.ts - regression coverage for the reasoning fixes.
+  src/components/library/UploadModal.tsx - duplicate document-code validation
+    and accurate supported-format copy.
+  src/services/pdf/extraction.ts - reports unsupported formats accurately.
+  src/pages/Settings.tsx - validates, imports and idempotently merges the
+    supplemental dataset.
+  src/store/store.tsx - includes supplemental profiles in cohort/reset behavior
+    and keeps the authenticated role when demo data is reset.
+  src/pages/Overview.tsx - explicit single-column minmax grid tracks and a
+    constrained batch card prevent mobile page overflow.
+  src/components/layout/AppShell.tsx - lets the search control shrink on narrow
+    screens rather than widening the topbar.
+  local-tools/tsconfig.json - includes the supplemental smoke test.
+  local-tools/engine-smoke.ts - prints verified baseline runtime counts.
+  LOCAL-SETUP.md - corrects setup guidance and documents verification limits.
+
+New local tools:
+  local-tools/generate-sample-datasets.cjs
+  local-tools/validate-sample-datasets.cjs
+  local-tools/sample-dataset-smoke.ts
+  local-tools/check-sample-datasets.cjs
+  local-tools/isolated-preview-proxy.cjs
+
+New data and evidence:
+  sample-datasets\ - 86 generated data/scenario/asset files; see
+    sample-datasets\README.txt and its documents\ and test-inputs\ folders.
+  verification-screenshots\ - the seven PNG browser captures listed above.
+  LOCAL-EXECUTION-REPORT.txt - this report.
+
+The workspace has no Git repository, so a Git diff/status inventory was not
+available. The file list above is based on the implementation work in this
+session.

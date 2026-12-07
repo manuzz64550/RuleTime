@@ -1,0 +1,242 @@
+[
+  {
+    "id": "AMEND-HIST-01",
+    "baseDocumentId": "SYN-X-REG-01",
+    "amendmentDocumentId": "SYN-X-AM-16",
+    "validFrom": "2021-07-01",
+    "validTo": null,
+    "relationship": "amends",
+    "authorityReview": "delegated-authority-scenario",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-16-01",
+      "CL-SYN-X-AM-16-02",
+      "CL-SYN-X-AM-16-03",
+      "CL-SYN-X-AM-16-04",
+      "CL-SYN-X-AM-16-05"
+    ]
+  },
+  {
+    "id": "AMEND-HIST-02",
+    "baseDocumentId": "SYN-X-REG-02",
+    "amendmentDocumentId": "SYN-X-AM-17",
+    "validFrom": "2022-07-01",
+    "validTo": null,
+    "relationship": "amends",
+    "authorityReview": "lower-authority-review-required",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-17-01",
+      "CL-SYN-X-AM-17-02",
+      "CL-SYN-X-AM-17-03",
+      "CL-SYN-X-AM-17-04",
+      "CL-SYN-X-AM-17-05"
+    ]
+  },
+  {
+    "id": "AMEND-HIST-03",
+    "baseDocumentId": "SYN-X-REG-03",
+    "amendmentDocumentId": "SYN-X-AM-18",
+    "validFrom": "2023-07-01",
+    "validTo": "2025-06-30",
+    "relationship": "amends",
+    "authorityReview": "delegated-authority-scenario",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-18-01",
+      "CL-SYN-X-AM-18-02",
+      "CL-SYN-X-AM-18-03",
+      "CL-SYN-X-AM-18-04",
+      "CL-SYN-X-AM-18-05"
+    ]
+  },
+  {
+    "id": "AMEND-HIST-04",
+    "baseDocumentId": "SYN-X-REG-04",
+    "amendmentDocumentId": "SYN-X-AM-19",
+    "validFrom": "2024-07-01",
+    "validTo": null,
+    "relationship": "amends",
+    "authorityReview": "lower-authority-review-required",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-19-01",
+      "CL-SYN-X-AM-19-02",
+      "CL-SYN-X-AM-19-03",
+      "CL-SYN-X-AM-19-04",
+      "CL-SYN-X-AM-19-05"
+    ]
+  },
+  {
+    "id": "AMEND-HIST-05",
+    "baseDocumentId": "SYN-X-REG-05",
+    "amendmentDocumentId": "SYN-X-AM-20",
+    "validFrom": "2025-07-01",
+    "validTo": null,
+    "relationship": "amends",
+    "authorityReview": "delegated-authority-scenario",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-20-01",
+      "CL-SYN-X-AM-20-02",
+      "CL-SYN-X-AM-20-03",
+      "CL-SYN-X-AM-20-04",
+      "CL-SYN-X-AM-20-05"
+    ]
+  },
+  {
+    "id": "AMEND-HIST-06",
+    "baseDocumentId": "SYN-X-REG-06",
+    "amendmentDocumentId": "SYN-X-AM-21",
+    "validFrom": "2026-07-01",
+    "validTo": null,
+    "relationship": "amends",
+    "authorityReview": "lower-authority-review-required",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-21-01",
+      "CL-SYN-X-AM-21-02",
+      "CL-SYN-X-AM-21-03",
+      "CL-SYN-X-AM-21-04",
+      "CL-SYN-X-AM-21-05"
+    ]
+  },
+  {
+    "id": "AMEND-HIST-07",
+    "baseDocumentId": "SYN-X-REG-07",
+    "amendmentDocumentId": "SYN-X-AM-22",
+    "validFrom": "2027-07-01",
+    "validTo": null,
+    "relationship": "amends",
+    "authorityReview": "delegated-authority-scenario",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-22-01",
+      "CL-SYN-X-AM-22-02",
+      "CL-SYN-X-AM-22-03",
+      "CL-SYN-X-AM-22-04",
+      "CL-SYN-X-AM-22-05"
+    ]
+  },
+  {
+    "id": "AMEND-HIST-08",
+    "baseDocumentId": "SYN-X-REG-08",
+    "amendmentDocumentId": "SYN-X-AM-23",
+    "validFrom": "2021-07-01",
+    "validTo": null,
+    "relationship": "amends",
+    "authorityReview": "lower-authority-review-required",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-23-01",
+      "CL-SYN-X-AM-23-02",
+      "CL-SYN-X-AM-23-03",
+      "CL-SYN-X-AM-23-04",
+      "CL-SYN-X-AM-23-05"
+    ]
+  },
+  {
+    "id": "AMEND-HIST-09",
+    "baseDocumentId": "SYN-X-REG-09",
+    "amendmentDocumentId": "SYN-X-AM-24",
+    "validFrom": "2022-07-01",
+    "validTo": null,
+    "relationship": "amends",
+    "authorityReview": "delegated-authority-scenario",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-24-01",
+      "CL-SYN-X-AM-24-02",
+      "CL-SYN-X-AM-24-03",
+      "CL-SYN-X-AM-24-04",
+      "CL-SYN-X-AM-24-05"
+    ]
+  },
+  {
+    "id": "AMEND-HIST-10",
+    "baseDocumentId": "SYN-X-REG-10",
+    "amendmentDocumentId": "SYN-X-AM-25",
+    "validFrom": "2023-07-01",
+    "validTo": "2025-06-30",
+    "relationship": "amends",
+    "authorityReview": "lower-authority-review-required",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-25-01",
+      "CL-SYN-X-AM-25-02",
+      "CL-SYN-X-AM-25-03",
+      "CL-SYN-X-AM-25-04",
+      "CL-SYN-X-AM-25-05"
+    ]
+  },
+  {
+    "id": "AMEND-HIST-11",
+    "baseDocumentId": "SYN-X-REG-11",
+    "amendmentDocumentId": "SYN-X-AM-26",
+    "validFrom": "2024-07-01",
+    "validTo": null,
+    "relationship": "amends",
+    "authorityReview": "delegated-authority-scenario",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-26-01",
+      "CL-SYN-X-AM-26-02",
+      "CL-SYN-X-AM-26-03",
+      "CL-SYN-X-AM-26-04",
+      "CL-SYN-X-AM-26-05"
+    ]
+  },
+  {
+    "id": "AMEND-HIST-12",
+    "baseDocumentId": "SYN-X-REG-12",
+    "amendmentDocumentId": "SYN-X-AM-27",
+    "validFrom": "2025-07-01",
+    "validTo": null,
+    "relationship": "amends",
+    "authorityReview": "lower-authority-review-required",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-27-01",
+      "CL-SYN-X-AM-27-02",
+      "CL-SYN-X-AM-27-03",
+      "CL-SYN-X-AM-27-04",
+      "CL-SYN-X-AM-27-05"
+    ]
+  },
+  {
+    "id": "AMEND-HIST-13",
+    "baseDocumentId": "SYN-X-REG-13",
+    "amendmentDocumentId": "SYN-X-AM-28",
+    "validFrom": "2026-07-01",
+    "validTo": null,
+    "relationship": "amends",
+    "authorityReview": "delegated-authority-scenario",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-28-01",
+      "CL-SYN-X-AM-28-02",
+      "CL-SYN-X-AM-28-03",
+      "CL-SYN-X-AM-28-04",
+      "CL-SYN-X-AM-28-05"
+    ]
+  },
+  {
+    "id": "AMEND-HIST-14",
+    "baseDocumentId": "SYN-X-REG-14",
+    "amendmentDocumentId": "SYN-X-AM-29",
+    "validFrom": "2027-07-01",
+    "validTo": null,
+    "relationship": "amends",
+    "authorityReview": "lower-authority-review-required",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-29-01",
+      "CL-SYN-X-AM-29-02",
+      "CL-SYN-X-AM-29-03",
+      "CL-SYN-X-AM-29-04",
+      "CL-SYN-X-AM-29-05"
+    ]
+  },
+  {
+    "id": "AMEND-HIST-15",
+    "baseDocumentId": "SYN-X-REG-15",
+    "amendmentDocumentId": "SYN-X-AM-30",
+    "validFrom": "2021-07-01",
+    "validTo": null,
+    "relationship": "amends",
+    "authorityReview": "delegated-authority-scenario",
+    "sourceClauseIds": [
+      "CL-SYN-X-AM-30-01",
+      "CL-SYN-X-AM-30-02",
+      "CL-SYN-X-AM-30-03",
+      "CL-SYN-X-AM-30-04",
+      "CL-SYN-X-AM-30-05"
+    ]
+  }
+]

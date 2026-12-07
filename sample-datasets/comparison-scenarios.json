@@ -1,0 +1,72 @@
+[
+  {
+    "id": "COMPARE-01",
+    "leftDocumentId": "SYN-X-REG-01",
+    "rightDocumentId": "SYN-X-AM-16",
+    "expectedRelation": "amendment",
+    "expectedChangedClauses": 5
+  },
+  {
+    "id": "COMPARE-02",
+    "leftDocumentId": "SYN-X-REG-02",
+    "rightDocumentId": "SYN-X-AM-17",
+    "expectedRelation": "amendment",
+    "expectedChangedClauses": 5
+  },
+  {
+    "id": "COMPARE-03",
+    "leftDocumentId": "SYN-X-REG-03",
+    "rightDocumentId": "SYN-X-AM-18",
+    "expectedRelation": "amendment",
+    "expectedChangedClauses": 5
+  },
+  {
+    "id": "COMPARE-04",
+    "leftDocumentId": "SYN-X-REG-04",
+    "rightDocumentId": "SYN-X-AM-19",
+    "expectedRelation": "amendment",
+    "expectedChangedClauses": 5
+  },
+  {
+    "id": "COMPARE-05",
+    "leftDocumentId": "SYN-X-REG-05",
+    "rightDocumentId": "SYN-X-AM-20",
+    "expectedRelation": "amendment",
+    "expectedChangedClauses": 5
+  },
+  {
+    "id": "COMPARE-06",
+    "leftDocumentId": "SYN-X-REG-06",
+    "rightDocumentId": "SYN-X-AM-21",
+    "expectedRelation": "amendment",
+    "expectedChangedClauses": 5
+  },
+  {
+    "id": "COMPARE-07",
+    "leftDocumentId": "SYN-X-REG-07",
+    "rightDocumentId": "SYN-X-AM-22",
+    "expectedRelation": "amendment",
+    "expectedChangedClauses": 5
+  },
+  {
+    "id": "COMPARE-08",
+    "leftDocumentId": "SYN-X-REG-08",
+    "rightDocumentId": "SYN-X-AM-23",
+    "expectedRelation": "amendment",
+    "expectedChangedClauses": 5
+  },
+  {
+    "id": "COMPARE-09",
+    "leftDocumentId": "SYN-X-REG-09",
+    "rightDocumentId": "SYN-X-AM-24",
+    "expectedRelation": "amendment",
+    "expectedChangedClauses": 5
+  },
+  {
+    "id": "COMPARE-10",
+    "leftDocumentId": "SYN-X-REG-10",
+    "rightDocumentId": "SYN-X-AM-25",
+    "expectedRelation": "amendment",
+    "expectedChangedClauses": 5
+  }
+]

@@ -1,0 +1,5940 @@
+[
+  {
+    "id": "CL-SYN-X-REG-01-01",
+    "docId": "SYN-X-REG-01",
+    "number": "R 1.1",
+    "title": "Minimum course attendance",
+    "page": 1,
+    "text": "Minimum course attendance for B19-CSE must satisfy 75 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "attendance",
+    "aspect": "minimum-attendance",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "attendance_pct",
+      "operator": ">=",
+      "value": 75,
+      "unit": "%"
+    },
+    "publicationDate": "2020-01-01",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-01-02",
+    "docId": "SYN-X-REG-01",
+    "number": "R 2.1",
+    "title": "Credits required for promotion",
+    "page": 1,
+    "text": "Credits required for promotion for B19-CSE must satisfy 22 credits. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "promotion",
+    "aspect": "credit-requirement",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "credits_earned",
+      "operator": ">=",
+      "value": 22,
+      "unit": "credits"
+    },
+    "publicationDate": "2020-01-01",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-01-03",
+    "docId": "SYN-X-REG-01",
+    "number": "R 3.1",
+    "title": "Revaluation application window",
+    "page": 1,
+    "text": "Revaluation application window for B19-CSE must satisfy 7 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "revaluation",
+    "aspect": "application-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 7,
+      "unit": "days"
+    },
+    "publicationDate": "2020-01-01",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-01-04",
+    "docId": "SYN-X-REG-01",
+    "number": "R 4.1",
+    "title": "Internship duration",
+    "page": 1,
+    "text": "Internship duration for B19-CSE must satisfy 8 weeks. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "internship",
+    "aspect": "duration",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "internship_weeks",
+      "operator": ">=",
+      "value": 8,
+      "unit": "weeks"
+    },
+    "publicationDate": "2020-01-01",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-01-05",
+    "docId": "SYN-X-REG-01",
+    "number": "R 5.1",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B19-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2020-01-01",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-16-01",
+    "docId": "SYN-X-AM-16",
+    "number": "A 1.7",
+    "title": "Internship duration",
+    "page": 1,
+    "text": "Internship duration for B19-CSE must satisfy 12 weeks. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "internship",
+    "aspect": "duration",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "internship_weeks",
+      "operator": ">=",
+      "value": 12,
+      "unit": "weeks"
+    },
+    "publicationDate": "2021-04-21",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-01-01"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-01-01",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-16-02",
+    "docId": "SYN-X-AM-16",
+    "number": "A 2.7",
+    "title": "Attendance condonation limit",
+    "page": 1,
+    "text": "Attendance condonation limit for B19-CSE must satisfy 15 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "condonation",
+    "aspect": "shortfall-limit",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "condonation_pct",
+      "operator": "<=",
+      "value": 15,
+      "unit": "%"
+    },
+    "publicationDate": "2021-04-21",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-01-02"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-01-02",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-16-03",
+    "docId": "SYN-X-AM-16",
+    "number": "A 3.7",
+    "title": "Outstanding backlog limit",
+    "page": 1,
+    "text": "Outstanding backlog limit for B19-CSE must satisfy 6 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "backlogs",
+    "aspect": "registration-limit",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 6,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2021-04-21",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-01-03"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-01-03",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-16-04",
+    "docId": "SYN-X-AM-16",
+    "number": "A 4.7",
+    "title": "Examination registration window",
+    "page": 1,
+    "text": "Examination registration window for B19-CSE must satisfy 21 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "exam-schedule",
+    "aspect": "registration-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 21,
+      "unit": "days"
+    },
+    "publicationDate": "2021-04-21",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-01-04"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-01-04",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-16-05",
+    "docId": "SYN-X-AM-16",
+    "number": "A 5.7",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Board of Studies may adopt prospective changes after documented review for B19-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2021-04-21",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-02-01",
+    "docId": "SYN-X-REG-02",
+    "number": "R 1.2",
+    "title": "Supplementary examination eligibility",
+    "page": 1,
+    "text": "Supplementary examination eligibility for B20-CSE must satisfy 5 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "supplementary",
+    "aspect": "eligibility",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 5,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2021-02-04",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-02-02",
+    "docId": "SYN-X-REG-02",
+    "number": "R 2.2",
+    "title": "Honours CGPA threshold",
+    "page": 1,
+    "text": "Honours CGPA threshold for B20-CSE must satisfy 8.0 CGPA. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "honours",
+    "aspect": "cgpa-cutoff",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "cgpa",
+      "operator": ">=",
+      "value": 8,
+      "unit": "CGPA"
+    },
+    "publicationDate": "2021-02-04",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-02-03",
+    "docId": "SYN-X-REG-02",
+    "number": "R 3.2",
+    "title": "Minimum course attendance",
+    "page": 1,
+    "text": "Minimum course attendance for B20-CSE must satisfy 80 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "attendance",
+    "aspect": "minimum-attendance",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "attendance_pct",
+      "operator": ">=",
+      "value": 80,
+      "unit": "%"
+    },
+    "publicationDate": "2021-02-04",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-02-04",
+    "docId": "SYN-X-REG-02",
+    "number": "R 4.2",
+    "title": "Credits required for promotion",
+    "page": 1,
+    "text": "Credits required for promotion for B20-CSE must satisfy 26 credits. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "promotion",
+    "aspect": "credit-requirement",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "credits_earned",
+      "operator": ">=",
+      "value": 26,
+      "unit": "credits"
+    },
+    "publicationDate": "2021-02-04",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-02-05",
+    "docId": "SYN-X-REG-02",
+    "number": "R 5.2",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B20-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2021-02-04",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-17-01",
+    "docId": "SYN-X-AM-17",
+    "number": "A 1.8",
+    "title": "Credits required for promotion",
+    "page": 1,
+    "text": "Credits required for promotion for B20-CSE must satisfy 30 credits. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "promotion",
+    "aspect": "credit-requirement",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "credits_earned",
+      "operator": ">=",
+      "value": 30,
+      "unit": "credits"
+    },
+    "publicationDate": "2022-05-24",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-02-01"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-02-01",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-17-02",
+    "docId": "SYN-X-AM-17",
+    "number": "A 2.8",
+    "title": "Revaluation application window",
+    "page": 1,
+    "text": "Revaluation application window for B20-CSE must satisfy 13 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "revaluation",
+    "aspect": "application-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 13,
+      "unit": "days"
+    },
+    "publicationDate": "2022-05-24",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-02-02"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-02-02",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-17-03",
+    "docId": "SYN-X-AM-17",
+    "number": "A 3.8",
+    "title": "Internship duration",
+    "page": 1,
+    "text": "Internship duration for B20-CSE must satisfy 16 weeks. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "internship",
+    "aspect": "duration",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "internship_weeks",
+      "operator": ">=",
+      "value": 16,
+      "unit": "weeks"
+    },
+    "publicationDate": "2022-05-24",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-02-03"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-02-03",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-17-04",
+    "docId": "SYN-X-AM-17",
+    "number": "A 4.8",
+    "title": "Attendance condonation limit",
+    "page": 1,
+    "text": "Attendance condonation limit for B20-CSE must satisfy 20 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "condonation",
+    "aspect": "shortfall-limit",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "condonation_pct",
+      "operator": "<=",
+      "value": 20,
+      "unit": "%"
+    },
+    "publicationDate": "2022-05-24",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-02-04"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-02-04",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-17-05",
+    "docId": "SYN-X-AM-17",
+    "number": "A 5.8",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Academic Council may adopt prospective changes after documented review for B20-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2022-05-24",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-03-01",
+    "docId": "SYN-X-REG-03",
+    "number": "R 1.3",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B20-ECE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2022-03-07",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-03-02",
+    "docId": "SYN-X-REG-03",
+    "number": "R 2.3",
+    "title": "Semester registration cut-off",
+    "page": 1,
+    "text": "Semester registration cut-off for B20-ECE must satisfy 13 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "registration",
+    "aspect": "timing",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "days_before_commencement",
+      "operator": ">=",
+      "value": 13,
+      "unit": "days"
+    },
+    "publicationDate": "2022-03-07",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-03-03",
+    "docId": "SYN-X-REG-03",
+    "number": "R 3.3",
+    "title": "Supplementary examination eligibility",
+    "page": 1,
+    "text": "Supplementary examination eligibility for B20-ECE must satisfy 6 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "supplementary",
+    "aspect": "eligibility",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 6,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2022-03-07",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-03-04",
+    "docId": "SYN-X-REG-03",
+    "number": "R 4.3",
+    "title": "Honours CGPA threshold",
+    "page": 1,
+    "text": "Honours CGPA threshold for B20-ECE must satisfy 8.5 CGPA. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "honours",
+    "aspect": "cgpa-cutoff",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "cgpa",
+      "operator": ">=",
+      "value": 8.5,
+      "unit": "CGPA"
+    },
+    "publicationDate": "2022-03-07",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-03-05",
+    "docId": "SYN-X-REG-03",
+    "number": "R 5.3",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B20-ECE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2022-03-07",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-18-01",
+    "docId": "SYN-X-AM-18",
+    "number": "A 1.9",
+    "title": "Honours CGPA threshold",
+    "page": 1,
+    "text": "Honours CGPA threshold for B20-ECE must satisfy 9.0 CGPA. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "honours",
+    "aspect": "cgpa-cutoff",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "cgpa",
+      "operator": ">=",
+      "value": 9,
+      "unit": "CGPA"
+    },
+    "publicationDate": "2023-06-02",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-03-01"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-03-01",
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-18-02",
+    "docId": "SYN-X-AM-18",
+    "number": "A 2.9",
+    "title": "Minimum course attendance",
+    "page": 1,
+    "text": "Minimum course attendance for B20-ECE must satisfy 90 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "attendance",
+    "aspect": "minimum-attendance",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "attendance_pct",
+      "operator": ">=",
+      "value": 90,
+      "unit": "%"
+    },
+    "publicationDate": "2023-06-02",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-03-02"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-03-02",
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-18-03",
+    "docId": "SYN-X-AM-18",
+    "number": "A 3.9",
+    "title": "Credits required for promotion",
+    "page": 1,
+    "text": "Credits required for promotion for B20-ECE must satisfy 34 credits. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "promotion",
+    "aspect": "credit-requirement",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "credits_earned",
+      "operator": ">=",
+      "value": 34,
+      "unit": "credits"
+    },
+    "publicationDate": "2023-06-02",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-03-03"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-03-03",
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-18-04",
+    "docId": "SYN-X-AM-18",
+    "number": "A 4.9",
+    "title": "Revaluation application window",
+    "page": 1,
+    "text": "Revaluation application window for B20-ECE must satisfy 16 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "revaluation",
+    "aspect": "application-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 16,
+      "unit": "days"
+    },
+    "publicationDate": "2023-06-02",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-03-04"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-03-04",
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-18-05",
+    "docId": "SYN-X-AM-18",
+    "number": "A 5.9",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Board of Studies may adopt prospective changes after documented review for B20-ECE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2023-06-02",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-04-01",
+    "docId": "SYN-X-REG-04",
+    "number": "R 1.4",
+    "title": "Outstanding backlog limit",
+    "page": 1,
+    "text": "Outstanding backlog limit for B21-CSE must satisfy 5 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "backlogs",
+    "aspect": "registration-limit",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B21-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 5,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2023-04-10",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-04-02",
+    "docId": "SYN-X-REG-04",
+    "number": "R 2.4",
+    "title": "Examination registration window",
+    "page": 1,
+    "text": "Examination registration window for B21-CSE must satisfy 14 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "exam-schedule",
+    "aspect": "registration-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B21-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 14,
+      "unit": "days"
+    },
+    "publicationDate": "2023-04-10",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-04-03",
+    "docId": "SYN-X-REG-04",
+    "number": "R 3.4",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B21-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B21-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2023-04-10",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-04-04",
+    "docId": "SYN-X-REG-04",
+    "number": "R 4.4",
+    "title": "Semester registration cut-off",
+    "page": 1,
+    "text": "Semester registration cut-off for B21-CSE must satisfy 7 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "registration",
+    "aspect": "timing",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B21-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_before_commencement",
+      "operator": ">=",
+      "value": 7,
+      "unit": "days"
+    },
+    "publicationDate": "2023-04-10",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-04-05",
+    "docId": "SYN-X-REG-04",
+    "number": "R 5.4",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B21-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B21-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2023-04-10",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-19-01",
+    "docId": "SYN-X-AM-19",
+    "number": "A 1.1",
+    "title": "Semester registration cut-off",
+    "page": 1,
+    "text": "Semester registration cut-off for B21-CSE must satisfy 10 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "registration",
+    "aspect": "timing",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B21-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_before_commencement",
+      "operator": ">=",
+      "value": 10,
+      "unit": "days"
+    },
+    "publicationDate": "2024-07-05",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-04-01"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-04-01",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-19-02",
+    "docId": "SYN-X-AM-19",
+    "number": "A 2.1",
+    "title": "Supplementary examination eligibility",
+    "page": 1,
+    "text": "Supplementary examination eligibility for B21-CSE must satisfy 5 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "supplementary",
+    "aspect": "eligibility",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B21-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 5,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2024-07-05",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-04-02"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-04-02",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-19-03",
+    "docId": "SYN-X-AM-19",
+    "number": "A 3.1",
+    "title": "Honours CGPA threshold",
+    "page": 1,
+    "text": "Honours CGPA threshold for B21-CSE must satisfy 8.0 CGPA. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "honours",
+    "aspect": "cgpa-cutoff",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B21-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "cgpa",
+      "operator": ">=",
+      "value": 8,
+      "unit": "CGPA"
+    },
+    "publicationDate": "2024-07-05",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-04-03"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-04-03",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-19-04",
+    "docId": "SYN-X-AM-19",
+    "number": "A 4.1",
+    "title": "Minimum course attendance",
+    "page": 1,
+    "text": "Minimum course attendance for B21-CSE must satisfy 80 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "attendance",
+    "aspect": "minimum-attendance",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B21-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "attendance_pct",
+      "operator": ">=",
+      "value": 80,
+      "unit": "%"
+    },
+    "publicationDate": "2024-07-05",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-04-04"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-04-04",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-19-05",
+    "docId": "SYN-X-AM-19",
+    "number": "A 5.1",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Academic Council may adopt prospective changes after documented review for B21-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B21-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2024-07-05",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-05-01",
+    "docId": "SYN-X-REG-05",
+    "number": "R 1.5",
+    "title": "Internship duration",
+    "page": 1,
+    "text": "Internship duration for B22-CSE must satisfy 12 weeks. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "internship",
+    "aspect": "duration",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "internship_weeks",
+      "operator": ">=",
+      "value": 12,
+      "unit": "weeks"
+    },
+    "publicationDate": "2024-05-13",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-05-02",
+    "docId": "SYN-X-REG-05",
+    "number": "R 2.5",
+    "title": "Attendance condonation limit",
+    "page": 1,
+    "text": "Attendance condonation limit for B22-CSE must satisfy 15 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "condonation",
+    "aspect": "shortfall-limit",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "condonation_pct",
+      "operator": "<=",
+      "value": 15,
+      "unit": "%"
+    },
+    "publicationDate": "2024-05-13",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-05-03",
+    "docId": "SYN-X-REG-05",
+    "number": "R 3.5",
+    "title": "Outstanding backlog limit",
+    "page": 1,
+    "text": "Outstanding backlog limit for B22-CSE must satisfy 6 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "backlogs",
+    "aspect": "registration-limit",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 6,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2024-05-13",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-05-04",
+    "docId": "SYN-X-REG-05",
+    "number": "R 4.5",
+    "title": "Examination registration window",
+    "page": 1,
+    "text": "Examination registration window for B22-CSE must satisfy 21 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "exam-schedule",
+    "aspect": "registration-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 21,
+      "unit": "days"
+    },
+    "publicationDate": "2024-05-13",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-05-05",
+    "docId": "SYN-X-REG-05",
+    "number": "R 5.5",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B22-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2024-05-13",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-20-01",
+    "docId": "SYN-X-AM-20",
+    "number": "A 1.2",
+    "title": "Examination registration window",
+    "page": 1,
+    "text": "Examination registration window for B22-CSE must satisfy 28 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "exam-schedule",
+    "aspect": "registration-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 28,
+      "unit": "days"
+    },
+    "publicationDate": "2025-08-08",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-05-01"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-05-01",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-20-02",
+    "docId": "SYN-X-AM-20",
+    "number": "A 2.2",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Board of Studies may adopt prospective changes after documented review for B22-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2025-08-08",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-20-03",
+    "docId": "SYN-X-AM-20",
+    "number": "A 3.2",
+    "title": "Semester registration cut-off",
+    "page": 1,
+    "text": "Semester registration cut-off for B22-CSE must satisfy 13 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "registration",
+    "aspect": "timing",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_before_commencement",
+      "operator": ">=",
+      "value": 13,
+      "unit": "days"
+    },
+    "publicationDate": "2025-08-08",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-05-03"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-05-03",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-20-04",
+    "docId": "SYN-X-AM-20",
+    "number": "A 4.2",
+    "title": "Supplementary examination eligibility",
+    "page": 1,
+    "text": "Supplementary examination eligibility for B22-CSE must satisfy 6 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "supplementary",
+    "aspect": "eligibility",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 6,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2025-08-08",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-05-04"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-05-04",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-20-05",
+    "docId": "SYN-X-AM-20",
+    "number": "A 5.2",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Board of Studies may adopt prospective changes after documented review for B22-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2025-08-08",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-06-01",
+    "docId": "SYN-X-REG-06",
+    "number": "R 1.6",
+    "title": "Credits required for promotion",
+    "page": 1,
+    "text": "Credits required for promotion for B22-ECE must satisfy 30 credits. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "promotion",
+    "aspect": "credit-requirement",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "credits_earned",
+      "operator": ">=",
+      "value": 30,
+      "unit": "credits"
+    },
+    "publicationDate": "2025-06-16",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-06-02",
+    "docId": "SYN-X-REG-06",
+    "number": "R 2.6",
+    "title": "Revaluation application window",
+    "page": 1,
+    "text": "Revaluation application window for B22-ECE must satisfy 13 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "revaluation",
+    "aspect": "application-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 13,
+      "unit": "days"
+    },
+    "publicationDate": "2025-06-16",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-06-03",
+    "docId": "SYN-X-REG-06",
+    "number": "R 3.6",
+    "title": "Internship duration",
+    "page": 1,
+    "text": "Internship duration for B22-ECE must satisfy 16 weeks. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "internship",
+    "aspect": "duration",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "internship_weeks",
+      "operator": ">=",
+      "value": 16,
+      "unit": "weeks"
+    },
+    "publicationDate": "2025-06-16",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-06-04",
+    "docId": "SYN-X-REG-06",
+    "number": "R 4.6",
+    "title": "Attendance condonation limit",
+    "page": 1,
+    "text": "Attendance condonation limit for B22-ECE must satisfy 20 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "condonation",
+    "aspect": "shortfall-limit",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "condonation_pct",
+      "operator": "<=",
+      "value": 20,
+      "unit": "%"
+    },
+    "publicationDate": "2025-06-16",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-06-05",
+    "docId": "SYN-X-REG-06",
+    "number": "R 5.6",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B22-ECE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2025-06-16",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-21-01",
+    "docId": "SYN-X-AM-21",
+    "number": "A 1.3",
+    "title": "Attendance condonation limit",
+    "page": 1,
+    "text": "Attendance condonation limit for B22-ECE must satisfy 25 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "condonation",
+    "aspect": "shortfall-limit",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "condonation_pct",
+      "operator": "<=",
+      "value": 25,
+      "unit": "%"
+    },
+    "publicationDate": "2026-09-11",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-06-01"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-06-01",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-21-02",
+    "docId": "SYN-X-AM-21",
+    "number": "A 2.3",
+    "title": "Outstanding backlog limit",
+    "page": 1,
+    "text": "Outstanding backlog limit for B22-ECE must satisfy 8 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "backlogs",
+    "aspect": "registration-limit",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 8,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2026-09-11",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-06-02"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-06-02",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-21-03",
+    "docId": "SYN-X-AM-21",
+    "number": "A 3.3",
+    "title": "Examination registration window",
+    "page": 1,
+    "text": "Examination registration window for B22-ECE must satisfy 35 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "exam-schedule",
+    "aspect": "registration-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 35,
+      "unit": "days"
+    },
+    "publicationDate": "2026-09-11",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-06-03"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-06-03",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-21-04",
+    "docId": "SYN-X-AM-21",
+    "number": "A 4.3",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Academic Council may adopt prospective changes after documented review for B22-ECE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2026-09-11",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-21-05",
+    "docId": "SYN-X-AM-21",
+    "number": "A 5.3",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Academic Council may adopt prospective changes after documented review for B22-ECE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B22-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2026-09-11",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-07-01",
+    "docId": "SYN-X-REG-07",
+    "number": "R 1.7",
+    "title": "Honours CGPA threshold",
+    "page": 1,
+    "text": "Honours CGPA threshold for B23-CSE must satisfy 7.5 CGPA. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "honours",
+    "aspect": "cgpa-cutoff",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "cgpa",
+      "operator": ">=",
+      "value": 7.5,
+      "unit": "CGPA"
+    },
+    "publicationDate": "2026-07-19",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-07-02",
+    "docId": "SYN-X-REG-07",
+    "number": "R 2.7",
+    "title": "Minimum course attendance",
+    "page": 1,
+    "text": "Minimum course attendance for B23-CSE must satisfy 75 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "attendance",
+    "aspect": "minimum-attendance",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "attendance_pct",
+      "operator": ">=",
+      "value": 75,
+      "unit": "%"
+    },
+    "publicationDate": "2026-07-19",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-07-03",
+    "docId": "SYN-X-REG-07",
+    "number": "R 3.7",
+    "title": "Credits required for promotion",
+    "page": 1,
+    "text": "Credits required for promotion for B23-CSE must satisfy 22 credits. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "promotion",
+    "aspect": "credit-requirement",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "credits_earned",
+      "operator": ">=",
+      "value": 22,
+      "unit": "credits"
+    },
+    "publicationDate": "2026-07-19",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-07-04",
+    "docId": "SYN-X-REG-07",
+    "number": "R 4.7",
+    "title": "Revaluation application window",
+    "page": 1,
+    "text": "Revaluation application window for B23-CSE must satisfy 7 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "revaluation",
+    "aspect": "application-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 7,
+      "unit": "days"
+    },
+    "publicationDate": "2026-07-19",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-07-05",
+    "docId": "SYN-X-REG-07",
+    "number": "R 5.7",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B23-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2026-07-19",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-22-01",
+    "docId": "SYN-X-AM-22",
+    "number": "A 1.4",
+    "title": "Revaluation application window",
+    "page": 1,
+    "text": "Revaluation application window for B23-CSE must satisfy 10 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "revaluation",
+    "aspect": "application-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 10,
+      "unit": "days"
+    },
+    "publicationDate": "2027-10-14",
+    "effectiveStart": "2027-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-07-01"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-07-01",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-22-02",
+    "docId": "SYN-X-AM-22",
+    "number": "A 2.4",
+    "title": "Internship duration",
+    "page": 1,
+    "text": "Internship duration for B23-CSE must satisfy 12 weeks. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "internship",
+    "aspect": "duration",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "internship_weeks",
+      "operator": ">=",
+      "value": 12,
+      "unit": "weeks"
+    },
+    "publicationDate": "2027-10-14",
+    "effectiveStart": "2027-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-07-02"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-07-02",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-22-03",
+    "docId": "SYN-X-AM-22",
+    "number": "A 3.4",
+    "title": "Attendance condonation limit",
+    "page": 1,
+    "text": "Attendance condonation limit for B23-CSE must satisfy 15 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "condonation",
+    "aspect": "shortfall-limit",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "condonation_pct",
+      "operator": "<=",
+      "value": 15,
+      "unit": "%"
+    },
+    "publicationDate": "2027-10-14",
+    "effectiveStart": "2027-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-07-03"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-07-03",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-22-04",
+    "docId": "SYN-X-AM-22",
+    "number": "A 4.4",
+    "title": "Outstanding backlog limit",
+    "page": 1,
+    "text": "Outstanding backlog limit for B23-CSE must satisfy 6 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "backlogs",
+    "aspect": "registration-limit",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 6,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2027-10-14",
+    "effectiveStart": "2027-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-07-04"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-07-04",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-22-05",
+    "docId": "SYN-X-AM-22",
+    "number": "A 5.4",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Board of Studies may adopt prospective changes after documented review for B23-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2027-10-14",
+    "effectiveStart": "2027-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-08-01",
+    "docId": "SYN-X-REG-08",
+    "number": "R 1.8",
+    "title": "Semester registration cut-off",
+    "page": 1,
+    "text": "Semester registration cut-off for B23-ECE must satisfy 10 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "registration",
+    "aspect": "timing",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "days_before_commencement",
+      "operator": ">=",
+      "value": 10,
+      "unit": "days"
+    },
+    "publicationDate": "2020-08-22",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-08-02",
+    "docId": "SYN-X-REG-08",
+    "number": "R 2.8",
+    "title": "Supplementary examination eligibility",
+    "page": 1,
+    "text": "Supplementary examination eligibility for B23-ECE must satisfy 5 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "supplementary",
+    "aspect": "eligibility",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 5,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2020-08-22",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-08-03",
+    "docId": "SYN-X-REG-08",
+    "number": "R 3.8",
+    "title": "Honours CGPA threshold",
+    "page": 1,
+    "text": "Honours CGPA threshold for B23-ECE must satisfy 8.0 CGPA. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "honours",
+    "aspect": "cgpa-cutoff",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "cgpa",
+      "operator": ">=",
+      "value": 8,
+      "unit": "CGPA"
+    },
+    "publicationDate": "2020-08-22",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-08-04",
+    "docId": "SYN-X-REG-08",
+    "number": "R 4.8",
+    "title": "Minimum course attendance",
+    "page": 1,
+    "text": "Minimum course attendance for B23-ECE must satisfy 80 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "attendance",
+    "aspect": "minimum-attendance",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "attendance_pct",
+      "operator": ">=",
+      "value": 80,
+      "unit": "%"
+    },
+    "publicationDate": "2020-08-22",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-08-05",
+    "docId": "SYN-X-REG-08",
+    "number": "R 5.8",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B23-ECE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2020-08-22",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-23-01",
+    "docId": "SYN-X-AM-23",
+    "number": "A 1.5",
+    "title": "Minimum course attendance",
+    "page": 1,
+    "text": "Minimum course attendance for B23-ECE must satisfy 85 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "attendance",
+    "aspect": "minimum-attendance",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "attendance_pct",
+      "operator": ">=",
+      "value": 85,
+      "unit": "%"
+    },
+    "publicationDate": "2021-11-17",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-08-01"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-08-01",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-23-02",
+    "docId": "SYN-X-AM-23",
+    "number": "A 2.5",
+    "title": "Credits required for promotion",
+    "page": 1,
+    "text": "Credits required for promotion for B23-ECE must satisfy 30 credits. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "promotion",
+    "aspect": "credit-requirement",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "credits_earned",
+      "operator": ">=",
+      "value": 30,
+      "unit": "credits"
+    },
+    "publicationDate": "2021-11-17",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-08-02"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-08-02",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-23-03",
+    "docId": "SYN-X-AM-23",
+    "number": "A 3.5",
+    "title": "Revaluation application window",
+    "page": 1,
+    "text": "Revaluation application window for B23-ECE must satisfy 13 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "revaluation",
+    "aspect": "application-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 13,
+      "unit": "days"
+    },
+    "publicationDate": "2021-11-17",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-08-03"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-08-03",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-23-04",
+    "docId": "SYN-X-AM-23",
+    "number": "A 4.5",
+    "title": "Internship duration",
+    "page": 1,
+    "text": "Internship duration for B23-ECE must satisfy 16 weeks. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "internship",
+    "aspect": "duration",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "internship_weeks",
+      "operator": ">=",
+      "value": 16,
+      "unit": "weeks"
+    },
+    "publicationDate": "2021-11-17",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-08-04"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-08-04",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-23-05",
+    "docId": "SYN-X-AM-23",
+    "number": "A 5.5",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Academic Council may adopt prospective changes after documented review for B23-ECE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2021"
+      ],
+      "batches": [
+        "B23-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2021-11-17",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-09-01",
+    "docId": "SYN-X-REG-09",
+    "number": "R 1.9",
+    "title": "Examination registration window",
+    "page": 1,
+    "text": "Examination registration window for B24-CSE must satisfy 28 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "exam-schedule",
+    "aspect": "registration-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 28,
+      "unit": "days"
+    },
+    "publicationDate": "2021-09-25",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-09-02",
+    "docId": "SYN-X-REG-09",
+    "number": "R 2.9",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B24-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2021-09-25",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-09-03",
+    "docId": "SYN-X-REG-09",
+    "number": "R 3.9",
+    "title": "Semester registration cut-off",
+    "page": 1,
+    "text": "Semester registration cut-off for B24-CSE must satisfy 13 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "registration",
+    "aspect": "timing",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_before_commencement",
+      "operator": ">=",
+      "value": 13,
+      "unit": "days"
+    },
+    "publicationDate": "2021-09-25",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-09-04",
+    "docId": "SYN-X-REG-09",
+    "number": "R 4.9",
+    "title": "Supplementary examination eligibility",
+    "page": 1,
+    "text": "Supplementary examination eligibility for B24-CSE must satisfy 6 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "supplementary",
+    "aspect": "eligibility",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 6,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2021-09-25",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-09-05",
+    "docId": "SYN-X-REG-09",
+    "number": "R 5.9",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B24-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2021-09-25",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-24-01",
+    "docId": "SYN-X-AM-24",
+    "number": "A 1.6",
+    "title": "Supplementary examination eligibility",
+    "page": 1,
+    "text": "Supplementary examination eligibility for B24-CSE must satisfy 7 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "supplementary",
+    "aspect": "eligibility",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 7,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2022-12-20",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-09-01"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-09-01",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-24-02",
+    "docId": "SYN-X-AM-24",
+    "number": "A 2.6",
+    "title": "Honours CGPA threshold",
+    "page": 1,
+    "text": "Honours CGPA threshold for B24-CSE must satisfy 9.0 CGPA. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "honours",
+    "aspect": "cgpa-cutoff",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "cgpa",
+      "operator": ">=",
+      "value": 9,
+      "unit": "CGPA"
+    },
+    "publicationDate": "2022-12-20",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-09-02"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-09-02",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-24-03",
+    "docId": "SYN-X-AM-24",
+    "number": "A 3.6",
+    "title": "Minimum course attendance",
+    "page": 1,
+    "text": "Minimum course attendance for B24-CSE must satisfy 90 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "attendance",
+    "aspect": "minimum-attendance",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "attendance_pct",
+      "operator": ">=",
+      "value": 90,
+      "unit": "%"
+    },
+    "publicationDate": "2022-12-20",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-09-03"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-09-03",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-24-04",
+    "docId": "SYN-X-AM-24",
+    "number": "A 4.6",
+    "title": "Credits required for promotion",
+    "page": 1,
+    "text": "Credits required for promotion for B24-CSE must satisfy 34 credits. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "promotion",
+    "aspect": "credit-requirement",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "credits_earned",
+      "operator": ">=",
+      "value": 34,
+      "unit": "credits"
+    },
+    "publicationDate": "2022-12-20",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-09-04"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-09-04",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-24-05",
+    "docId": "SYN-X-AM-24",
+    "number": "A 5.6",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Board of Studies may adopt prospective changes after documented review for B24-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2022-12-20",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-10-01",
+    "docId": "SYN-X-REG-10",
+    "number": "R 1.1",
+    "title": "Attendance condonation limit",
+    "page": 1,
+    "text": "Attendance condonation limit for B24-ECE must satisfy 10 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "condonation",
+    "aspect": "shortfall-limit",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "condonation_pct",
+      "operator": "<=",
+      "value": 10,
+      "unit": "%"
+    },
+    "publicationDate": "2022-10-03",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-10-02",
+    "docId": "SYN-X-REG-10",
+    "number": "R 2.1",
+    "title": "Outstanding backlog limit",
+    "page": 1,
+    "text": "Outstanding backlog limit for B24-ECE must satisfy 5 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "backlogs",
+    "aspect": "registration-limit",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 5,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2022-10-03",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-10-03",
+    "docId": "SYN-X-REG-10",
+    "number": "R 3.1",
+    "title": "Examination registration window",
+    "page": 1,
+    "text": "Examination registration window for B24-ECE must satisfy 14 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "exam-schedule",
+    "aspect": "registration-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 14,
+      "unit": "days"
+    },
+    "publicationDate": "2022-10-03",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-10-04",
+    "docId": "SYN-X-REG-10",
+    "number": "R 4.1",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B24-ECE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2022-10-03",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-10-05",
+    "docId": "SYN-X-REG-10",
+    "number": "R 5.1",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B24-ECE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2022-10-03",
+    "effectiveStart": "2022-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-25-01",
+    "docId": "SYN-X-AM-25",
+    "number": "A 1.7",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Academic Council may adopt prospective changes after documented review for B24-ECE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2023-01-23",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-25-02",
+    "docId": "SYN-X-AM-25",
+    "number": "A 2.7",
+    "title": "Semester registration cut-off",
+    "page": 1,
+    "text": "Semester registration cut-off for B24-ECE must satisfy 10 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "registration",
+    "aspect": "timing",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "days_before_commencement",
+      "operator": ">=",
+      "value": 10,
+      "unit": "days"
+    },
+    "publicationDate": "2023-01-23",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-10-02"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-10-02",
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-25-03",
+    "docId": "SYN-X-AM-25",
+    "number": "A 3.7",
+    "title": "Supplementary examination eligibility",
+    "page": 1,
+    "text": "Supplementary examination eligibility for B24-ECE must satisfy 5 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "supplementary",
+    "aspect": "eligibility",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 5,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2023-01-23",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-10-03"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-10-03",
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-25-04",
+    "docId": "SYN-X-AM-25",
+    "number": "A 4.7",
+    "title": "Honours CGPA threshold",
+    "page": 1,
+    "text": "Honours CGPA threshold for B24-ECE must satisfy 8.0 CGPA. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "honours",
+    "aspect": "cgpa-cutoff",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "cgpa",
+      "operator": ">=",
+      "value": 8,
+      "unit": "CGPA"
+    },
+    "publicationDate": "2023-01-23",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-10-04"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-10-04",
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-25-05",
+    "docId": "SYN-X-AM-25",
+    "number": "A 5.7",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Academic Council may adopt prospective changes after documented review for B24-ECE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B24-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2023-01-23",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-11-01",
+    "docId": "SYN-X-REG-11",
+    "number": "R 1.2",
+    "title": "Revaluation application window",
+    "page": 1,
+    "text": "Revaluation application window for B25-CSE must satisfy 10 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "revaluation",
+    "aspect": "application-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B25-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 10,
+      "unit": "days"
+    },
+    "publicationDate": "2023-11-06",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-11-02",
+    "docId": "SYN-X-REG-11",
+    "number": "R 2.2",
+    "title": "Internship duration",
+    "page": 1,
+    "text": "Internship duration for B25-CSE must satisfy 12 weeks. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "internship",
+    "aspect": "duration",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B25-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "internship_weeks",
+      "operator": ">=",
+      "value": 12,
+      "unit": "weeks"
+    },
+    "publicationDate": "2023-11-06",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-11-03",
+    "docId": "SYN-X-REG-11",
+    "number": "R 3.2",
+    "title": "Attendance condonation limit",
+    "page": 1,
+    "text": "Attendance condonation limit for B25-CSE must satisfy 15 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "condonation",
+    "aspect": "shortfall-limit",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B25-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "condonation_pct",
+      "operator": "<=",
+      "value": 15,
+      "unit": "%"
+    },
+    "publicationDate": "2023-11-06",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-11-04",
+    "docId": "SYN-X-REG-11",
+    "number": "R 4.2",
+    "title": "Outstanding backlog limit",
+    "page": 1,
+    "text": "Outstanding backlog limit for B25-CSE must satisfy 6 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "backlogs",
+    "aspect": "registration-limit",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B25-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 6,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2023-11-06",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-11-05",
+    "docId": "SYN-X-REG-11",
+    "number": "R 5.2",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B25-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B25-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2023-11-06",
+    "effectiveStart": "2023-07-01",
+    "effectiveEnd": "2025-06-30",
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-26-01",
+    "docId": "SYN-X-AM-26",
+    "number": "A 1.8",
+    "title": "Outstanding backlog limit",
+    "page": 1,
+    "text": "Outstanding backlog limit for B25-CSE must satisfy 7 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "backlogs",
+    "aspect": "registration-limit",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B25-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 7,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2024-02-01",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-11-01"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-11-01",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-26-02",
+    "docId": "SYN-X-AM-26",
+    "number": "A 2.8",
+    "title": "Examination registration window",
+    "page": 1,
+    "text": "Examination registration window for B25-CSE must satisfy 28 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "exam-schedule",
+    "aspect": "registration-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B25-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 28,
+      "unit": "days"
+    },
+    "publicationDate": "2024-02-01",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-11-02"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-11-02",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-26-03",
+    "docId": "SYN-X-AM-26",
+    "number": "A 3.8",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Board of Studies may adopt prospective changes after documented review for B25-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B25-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2024-02-01",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-26-04",
+    "docId": "SYN-X-AM-26",
+    "number": "A 4.8",
+    "title": "Semester registration cut-off",
+    "page": 1,
+    "text": "Semester registration cut-off for B25-CSE must satisfy 13 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "registration",
+    "aspect": "timing",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B25-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_before_commencement",
+      "operator": ">=",
+      "value": 13,
+      "unit": "days"
+    },
+    "publicationDate": "2024-02-01",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-11-04"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-11-04",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-26-05",
+    "docId": "SYN-X-AM-26",
+    "number": "A 5.8",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Board of Studies may adopt prospective changes after documented review for B25-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B25-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2024-02-01",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-12-01",
+    "docId": "SYN-X-REG-12",
+    "number": "R 1.3",
+    "title": "Minimum course attendance",
+    "page": 1,
+    "text": "Minimum course attendance for B26-CSE must satisfy 85 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "attendance",
+    "aspect": "minimum-attendance",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B26-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "attendance_pct",
+      "operator": ">=",
+      "value": 85,
+      "unit": "%"
+    },
+    "publicationDate": "2024-12-09",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-12-02",
+    "docId": "SYN-X-REG-12",
+    "number": "R 2.3",
+    "title": "Credits required for promotion",
+    "page": 1,
+    "text": "Credits required for promotion for B26-CSE must satisfy 30 credits. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "promotion",
+    "aspect": "credit-requirement",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B26-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "credits_earned",
+      "operator": ">=",
+      "value": 30,
+      "unit": "credits"
+    },
+    "publicationDate": "2024-12-09",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-12-03",
+    "docId": "SYN-X-REG-12",
+    "number": "R 3.3",
+    "title": "Revaluation application window",
+    "page": 1,
+    "text": "Revaluation application window for B26-CSE must satisfy 13 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "revaluation",
+    "aspect": "application-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B26-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 13,
+      "unit": "days"
+    },
+    "publicationDate": "2024-12-09",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-12-04",
+    "docId": "SYN-X-REG-12",
+    "number": "R 4.3",
+    "title": "Internship duration",
+    "page": 1,
+    "text": "Internship duration for B26-CSE must satisfy 16 weeks. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "internship",
+    "aspect": "duration",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B26-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "internship_weeks",
+      "operator": ">=",
+      "value": 16,
+      "unit": "weeks"
+    },
+    "publicationDate": "2024-12-09",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-12-05",
+    "docId": "SYN-X-REG-12",
+    "number": "R 5.3",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B26-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B26-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2024-12-09",
+    "effectiveStart": "2024-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-27-01",
+    "docId": "SYN-X-AM-27",
+    "number": "A 1.9",
+    "title": "Internship duration",
+    "page": 1,
+    "text": "Internship duration for B26-CSE must satisfy 20 weeks. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "internship",
+    "aspect": "duration",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B26-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "internship_weeks",
+      "operator": ">=",
+      "value": 20,
+      "unit": "weeks"
+    },
+    "publicationDate": "2025-03-04",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-12-01"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-12-01",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-27-02",
+    "docId": "SYN-X-AM-27",
+    "number": "A 2.9",
+    "title": "Attendance condonation limit",
+    "page": 1,
+    "text": "Attendance condonation limit for B26-CSE must satisfy 25 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "condonation",
+    "aspect": "shortfall-limit",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B26-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "condonation_pct",
+      "operator": "<=",
+      "value": 25,
+      "unit": "%"
+    },
+    "publicationDate": "2025-03-04",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-12-02"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-12-02",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-27-03",
+    "docId": "SYN-X-AM-27",
+    "number": "A 3.9",
+    "title": "Outstanding backlog limit",
+    "page": 1,
+    "text": "Outstanding backlog limit for B26-CSE must satisfy 8 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "backlogs",
+    "aspect": "registration-limit",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B26-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 8,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2025-03-04",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-12-03"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-12-03",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-27-04",
+    "docId": "SYN-X-AM-27",
+    "number": "A 4.9",
+    "title": "Examination registration window",
+    "page": 1,
+    "text": "Examination registration window for B26-CSE must satisfy 35 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "exam-schedule",
+    "aspect": "registration-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B26-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 35,
+      "unit": "days"
+    },
+    "publicationDate": "2025-03-04",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-12-04"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-12-04",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-27-05",
+    "docId": "SYN-X-AM-27",
+    "number": "A 5.9",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Academic Council may adopt prospective changes after documented review for B26-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2024"
+      ],
+      "batches": [
+        "B26-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2025-03-04",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-13-01",
+    "docId": "SYN-X-REG-13",
+    "number": "R 1.4",
+    "title": "Supplementary examination eligibility",
+    "page": 1,
+    "text": "Supplementary examination eligibility for B19-CSE must satisfy 4 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "supplementary",
+    "aspect": "eligibility",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 4,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2025-01-12",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-13-02",
+    "docId": "SYN-X-REG-13",
+    "number": "R 2.4",
+    "title": "Honours CGPA threshold",
+    "page": 1,
+    "text": "Honours CGPA threshold for B19-CSE must satisfy 7.5 CGPA. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "honours",
+    "aspect": "cgpa-cutoff",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "cgpa",
+      "operator": ">=",
+      "value": 7.5,
+      "unit": "CGPA"
+    },
+    "publicationDate": "2025-01-12",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-13-03",
+    "docId": "SYN-X-REG-13",
+    "number": "R 3.4",
+    "title": "Minimum course attendance",
+    "page": 1,
+    "text": "Minimum course attendance for B19-CSE must satisfy 75 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "attendance",
+    "aspect": "minimum-attendance",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "attendance_pct",
+      "operator": ">=",
+      "value": 75,
+      "unit": "%"
+    },
+    "publicationDate": "2025-01-12",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-13-04",
+    "docId": "SYN-X-REG-13",
+    "number": "R 4.4",
+    "title": "Credits required for promotion",
+    "page": 1,
+    "text": "Credits required for promotion for B19-CSE must satisfy 22 credits. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "promotion",
+    "aspect": "credit-requirement",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "credits_earned",
+      "operator": ">=",
+      "value": 22,
+      "unit": "credits"
+    },
+    "publicationDate": "2025-01-12",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-13-05",
+    "docId": "SYN-X-REG-13",
+    "number": "R 5.4",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B19-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2025-01-12",
+    "effectiveStart": "2025-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-28-01",
+    "docId": "SYN-X-AM-28",
+    "number": "A 1.1",
+    "title": "Credits required for promotion",
+    "page": 1,
+    "text": "Credits required for promotion for B19-CSE must satisfy 26 credits. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "promotion",
+    "aspect": "credit-requirement",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "credits_earned",
+      "operator": ">=",
+      "value": 26,
+      "unit": "credits"
+    },
+    "publicationDate": "2026-04-07",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-13-01"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-13-01",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-28-02",
+    "docId": "SYN-X-AM-28",
+    "number": "A 2.1",
+    "title": "Revaluation application window",
+    "page": 1,
+    "text": "Revaluation application window for B19-CSE must satisfy 10 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "revaluation",
+    "aspect": "application-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 10,
+      "unit": "days"
+    },
+    "publicationDate": "2026-04-07",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-13-02"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-13-02",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-28-03",
+    "docId": "SYN-X-AM-28",
+    "number": "A 3.1",
+    "title": "Internship duration",
+    "page": 1,
+    "text": "Internship duration for B19-CSE must satisfy 12 weeks. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "internship",
+    "aspect": "duration",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "internship_weeks",
+      "operator": ">=",
+      "value": 12,
+      "unit": "weeks"
+    },
+    "publicationDate": "2026-04-07",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-13-03"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-13-03",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-28-04",
+    "docId": "SYN-X-AM-28",
+    "number": "A 4.1",
+    "title": "Attendance condonation limit",
+    "page": 1,
+    "text": "Attendance condonation limit for B19-CSE must satisfy 15 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "condonation",
+    "aspect": "shortfall-limit",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "condonation_pct",
+      "operator": "<=",
+      "value": 15,
+      "unit": "%"
+    },
+    "publicationDate": "2026-04-07",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-13-04"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-13-04",
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-28-05",
+    "docId": "SYN-X-AM-28",
+    "number": "A 5.1",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Board of Studies may adopt prospective changes after documented review for B19-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B19-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2026-04-07",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-14-01",
+    "docId": "SYN-X-REG-14",
+    "number": "R 1.5",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B20-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2026-02-15",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-14-02",
+    "docId": "SYN-X-REG-14",
+    "number": "R 2.5",
+    "title": "Semester registration cut-off",
+    "page": 1,
+    "text": "Semester registration cut-off for B20-CSE must satisfy 10 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "registration",
+    "aspect": "timing",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_before_commencement",
+      "operator": ">=",
+      "value": 10,
+      "unit": "days"
+    },
+    "publicationDate": "2026-02-15",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-14-03",
+    "docId": "SYN-X-REG-14",
+    "number": "R 3.5",
+    "title": "Supplementary examination eligibility",
+    "page": 1,
+    "text": "Supplementary examination eligibility for B20-CSE must satisfy 5 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "supplementary",
+    "aspect": "eligibility",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 5,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2026-02-15",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-14-04",
+    "docId": "SYN-X-REG-14",
+    "number": "R 4.5",
+    "title": "Honours CGPA threshold",
+    "page": 1,
+    "text": "Honours CGPA threshold for B20-CSE must satisfy 8.0 CGPA. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "honours",
+    "aspect": "cgpa-cutoff",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "cgpa",
+      "operator": ">=",
+      "value": 8,
+      "unit": "CGPA"
+    },
+    "publicationDate": "2026-02-15",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-14-05",
+    "docId": "SYN-X-REG-14",
+    "number": "R 5.5",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B20-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2026-02-15",
+    "effectiveStart": "2026-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "pending",
+    "verification": "unverified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-29-01",
+    "docId": "SYN-X-AM-29",
+    "number": "A 1.2",
+    "title": "Honours CGPA threshold",
+    "page": 1,
+    "text": "Honours CGPA threshold for B20-CSE must satisfy 8.5 CGPA. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "honours",
+    "aspect": "cgpa-cutoff",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "cgpa",
+      "operator": ">=",
+      "value": 8.5,
+      "unit": "CGPA"
+    },
+    "publicationDate": "2027-05-10",
+    "effectiveStart": "2027-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-14-01"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-14-01",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-29-02",
+    "docId": "SYN-X-AM-29",
+    "number": "A 2.2",
+    "title": "Minimum course attendance",
+    "page": 1,
+    "text": "Minimum course attendance for B20-CSE must satisfy 85 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "attendance",
+    "aspect": "minimum-attendance",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "attendance_pct",
+      "operator": ">=",
+      "value": 85,
+      "unit": "%"
+    },
+    "publicationDate": "2027-05-10",
+    "effectiveStart": "2027-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-14-02"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-14-02",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-29-03",
+    "docId": "SYN-X-AM-29",
+    "number": "A 3.2",
+    "title": "Credits required for promotion",
+    "page": 1,
+    "text": "Credits required for promotion for B20-CSE must satisfy 30 credits. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "promotion",
+    "aspect": "credit-requirement",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "credits_earned",
+      "operator": ">=",
+      "value": 30,
+      "unit": "credits"
+    },
+    "publicationDate": "2027-05-10",
+    "effectiveStart": "2027-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-14-03"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-14-03",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-29-04",
+    "docId": "SYN-X-AM-29",
+    "number": "A 4.2",
+    "title": "Revaluation application window",
+    "page": 1,
+    "text": "Revaluation application window for B20-CSE must satisfy 13 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "revaluation",
+    "aspect": "application-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 13,
+      "unit": "days"
+    },
+    "publicationDate": "2027-05-10",
+    "effectiveStart": "2027-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-14-04"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-14-04",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-29-05",
+    "docId": "SYN-X-AM-29",
+    "number": "A 5.2",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Academic Council may adopt prospective changes after documented review for B20-CSE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-CSE"
+      ],
+      "branches": [
+        "CSE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2027-05-10",
+    "effectiveStart": "2027-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-15-01",
+    "docId": "SYN-X-REG-15",
+    "number": "R 1.6",
+    "title": "Outstanding backlog limit",
+    "page": 1,
+    "text": "Outstanding backlog limit for B20-ECE must satisfy 7 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "backlogs",
+    "aspect": "registration-limit",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 7,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2020-03-18",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-15-02",
+    "docId": "SYN-X-REG-15",
+    "number": "R 2.6",
+    "title": "Examination registration window",
+    "page": 1,
+    "text": "Examination registration window for B20-ECE must satisfy 28 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "exam-schedule",
+    "aspect": "registration-window",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "days_window",
+      "operator": "<=",
+      "value": 28,
+      "unit": "days"
+    },
+    "publicationDate": "2020-03-18",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-15-03",
+    "docId": "SYN-X-REG-15",
+    "number": "R 3.6",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B20-ECE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2020-03-18",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-15-04",
+    "docId": "SYN-X-REG-15",
+    "number": "R 4.6",
+    "title": "Semester registration cut-off",
+    "page": 1,
+    "text": "Semester registration cut-off for B20-ECE must satisfy 13 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "registration",
+    "aspect": "timing",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "days_before_commencement",
+      "operator": ">=",
+      "value": 13,
+      "unit": "days"
+    },
+    "publicationDate": "2020-03-18",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-REG-15-05",
+    "docId": "SYN-X-REG-15",
+    "number": "R 5.6",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The University Senate may adopt prospective changes after documented review for B20-ECE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2020-03-18",
+    "effectiveStart": "2020-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-30-01",
+    "docId": "SYN-X-AM-30",
+    "number": "A 1.3",
+    "title": "Semester registration cut-off",
+    "page": 1,
+    "text": "Semester registration cut-off for B20-ECE must satisfy 16 days. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "registration",
+    "aspect": "timing",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "days_before_commencement",
+      "operator": ">=",
+      "value": 16,
+      "unit": "days"
+    },
+    "publicationDate": "2021-06-13",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-15-01"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-15-01",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-30-02",
+    "docId": "SYN-X-AM-30",
+    "number": "A 2.3",
+    "title": "Supplementary examination eligibility",
+    "page": 1,
+    "text": "Supplementary examination eligibility for B20-ECE must satisfy 7 backlogs. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "supplementary",
+    "aspect": "eligibility",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "backlog_count",
+      "operator": "<=",
+      "value": 7,
+      "unit": "backlogs"
+    },
+    "publicationDate": "2021-06-13",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-15-02"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-15-02",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-30-03",
+    "docId": "SYN-X-AM-30",
+    "number": "A 3.3",
+    "title": "Honours CGPA threshold",
+    "page": 1,
+    "text": "Honours CGPA threshold for B20-ECE must satisfy 9.0 CGPA. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "honours",
+    "aspect": "cgpa-cutoff",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "cgpa",
+      "operator": ">=",
+      "value": 9,
+      "unit": "CGPA"
+    },
+    "publicationDate": "2021-06-13",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-15-03"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-15-03",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-30-04",
+    "docId": "SYN-X-AM-30",
+    "number": "A 4.3",
+    "title": "Minimum course attendance",
+    "page": 1,
+    "text": "Minimum course attendance for B20-ECE must satisfy 90 %. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "attendance",
+    "aspect": "minimum-attendance",
+    "stance": "mandatory",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": {
+      "metric": "attendance_pct",
+      "operator": ">=",
+      "value": 90,
+      "unit": "%"
+    },
+    "publicationDate": "2021-06-13",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [
+      "CL-SYN-X-REG-15-04"
+    ],
+    "exempts": [],
+    "dependsOn": [],
+    "amends": "CL-SYN-X-REG-15-04",
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  },
+  {
+    "id": "CL-SYN-X-AM-30-05",
+    "docId": "SYN-X-AM-30",
+    "number": "A 5.3",
+    "title": "Delegated amendment authority",
+    "page": 1,
+    "text": "The Board of Studies may adopt prospective changes after documented review for B20-ECE. SYNTHETIC DEMONSTRATION DATA — NOT AN OFFICIAL UNIVERSITY REGULATION.",
+    "topic": "amendment-power",
+    "aspect": "delegation",
+    "stance": "permissive",
+    "scope": {
+      "schemes": [
+        "SCHEME-2019"
+      ],
+      "batches": [
+        "B20-ECE"
+      ],
+      "branches": [
+        "ECE"
+      ]
+    },
+    "condition": null,
+    "publicationDate": "2021-06-13",
+    "effectiveStart": "2021-07-01",
+    "effectiveEnd": null,
+    "exceptions": [],
+    "references": [],
+    "exempts": [],
+    "dependsOn": [],
+    "delegatesTo": [
+      "Academic Council"
+    ],
+    "status": "active",
+    "verification": "verified",
+    "verificationNote": "Generated synthetic demonstration rule; not an official regulation.",
+    "origin": "seed"
+  }
+]
